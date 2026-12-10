@@ -1,0 +1,660 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>İnegöl Ulusal Robot Yarışması 2027</title>
+<meta name="description" content="İnegöl Ulusal Robot Yarışması 2027 — 3 Nisan 2027, İnegöl/Bursa. 9 kategori, çevrim içi takım başvurusu, başvuru takibi ve kura sonuçları.">
+<meta property="og:image" content="afis.jpg">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Exo+2:wght@500;700;800;900&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+/* Plan: koyu gece mavisi zemin, neon camgöbeği + mor + altın vurgular (afişle uyumlu); başlıklar Exo 2, metin Inter */
+:root{--bg:#060b1f;--bg2:#0b1433;--card:#0f1a40;--line:#22336b;--tx:#e8eeff;--mut:#9fb0dc;--cy:#27d3ff;--pu:#a04bff;--pk:#ff3d8b;--go:#ffc83d;--gr:#3be38b;--rd:#ff5a5a;--r:18px}
+*{box-sizing:border-box}html{scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--tx);font:16px/1.6 Inter,system-ui,sans-serif;-webkit-font-smoothing:antialiased}
+h1,h2,h3,h4{font-family:"Exo 2",Inter,sans-serif;line-height:1.15;margin:0}
+a{color:var(--cy)}.wrap{max-width:1180px;margin:0 auto;padding:0 20px}
+section{padding:80px 0;scroll-margin-top:64px}.eyebrow{color:var(--cy);font-weight:700;letter-spacing:.14em;text-transform:uppercase;font-size:13px}
+.h2{font-size:clamp(28px,4vw,42px);margin:8px 0 14px}.lead{color:var(--mut);max-width:720px;margin:0 0 34px}
+.btn{display:inline-flex;align-items:center;gap:8px;border:0;border-radius:999px;padding:13px 24px;font:700 15px Inter;cursor:pointer;text-decoration:none;transition:transform .15s,box-shadow .15s}
+.btn-p{background:linear-gradient(90deg,var(--cy),var(--pu));color:#fff;box-shadow:0 6px 24px #27d3ff40}.btn-p:hover{transform:translateY(-2px);box-shadow:0 10px 30px #a04bff60}
+.btn-g{background:transparent;color:var(--tx);border:1.5px solid var(--line)}.btn-g:hover{border-color:var(--cy)}
+.tag{display:inline-block;font-size:12px;font-weight:700;padding:3px 10px;border-radius:999px;letter-spacing:.03em}
+.t-oo{background:#ffc83d22;color:var(--go)}.t-li{background:#a04bff2a;color:#c99bff}.t-ol{background:#27d3ff22;color:var(--cy)}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+
+<style>
+.nav{position:sticky;top:0;z-index:50;background:#060b1fdd;backdrop-filter:blur(12px);border-bottom:1px solid #22336b88}
+.nav .wrap{display:flex;align-items:center;gap:18px;height:64px}
+.logo{display:flex;align-items:center;gap:10px;text-decoration:none;color:var(--tx);font:800 17px "Exo 2";white-space:nowrap}
+.logo i{width:34px;height:34px;border-radius:10px;background:linear-gradient(135deg,var(--cy),var(--pu));display:grid;place-items:center;font-style:normal;font-size:18px}
+.menu{display:flex;gap:4px;margin-left:auto}.menu a{color:var(--mut);text-decoration:none;font-weight:600;font-size:14px;padding:8px 11px;border-radius:10px}.menu a:hover{color:var(--tx);background:#ffffff0d}
+.nav .btn{padding:9px 18px;font-size:14px}.burger{display:none;margin-left:auto;background:none;border:1px solid var(--line);color:var(--tx);border-radius:10px;padding:7px 11px;font-size:18px}
+@media(max-width:980px){.menu{display:none;position:absolute;top:64px;left:0;right:0;flex-direction:column;background:var(--bg2);padding:12px 20px;border-bottom:1px solid var(--line)}.menu.open{display:flex}.burger{display:block}.nav .btn-p{display:none}}
+</style>
+<nav class="nav"><div class="wrap">
+  <a class="logo" href="#top"><i>🤖</i>İnegöl Robot 2027</a>
+  <div class="menu" id="menu">
+    <a href="#hakkinda">Yarışma</a><a href="#kategoriler">Kategoriler</a><a href="#surec">Süreç</a><a href="#basvuru">Başvuru</a><a href="#takip">Başvuru Takip</a><a href="#kura">Kura</a><a href="#kurallar">Kurallar</a><a href="#sss">SSS</a><a href="#iletisim">İletişim</a>
+  </div>
+  <button class="burger" id="burger" aria-label="Menü">☰</button>
+  <a class="btn btn-p" href="#basvuru">Başvuru Yap</a>
+</div></nav>
+
+<style>
+.hero{position:relative;padding:34px 0 50px;background:radial-gradient(900px 500px at 15% 10%,#27d3ff22,transparent 60%),radial-gradient(800px 500px at 90% 30%,#a04bff2e,transparent 60%),var(--bg)}
+.topbar{display:flex;justify-content:space-between;align-items:center;gap:10px;flex-wrap:wrap;margin-bottom:18px}
+.org{display:inline-flex;gap:8px;align-items:center;background:#ffffff0d;border:1px solid var(--line);padding:6px 14px;border-radius:999px;font-size:13px;color:var(--mut);font-weight:600}
+.admin-b{display:inline-flex;gap:8px;align-items:center;background:linear-gradient(90deg,#ffc83d22,#ff9a3d22);border:1px solid #ffc83d66;color:var(--go);padding:6px 14px;border-radius:999px;font-size:13.5px;font-weight:700}
+.banner{position:relative;border-radius:24px;overflow:hidden;border:1px solid var(--line);box-shadow:0 30px 80px #000a,0 0 0 1px #27d3ff22;cursor:zoom-in}.banner img{display:block;width:100%;height:auto}
+.banner .zoom{position:absolute;right:14px;bottom:14px;background:#060b1fcc;border:1px solid var(--line);border-radius:999px;padding:6px 12px;font-size:12.5px;font-weight:600}
+.dash{display:grid;grid-template-columns:1.15fr 1fr;gap:18px;margin-top:18px}
+.panel{background:var(--card);border:1px solid var(--line);border-radius:20px;padding:20px}.panel h3{font-size:18px;display:flex;align-items:center;gap:8px;margin-bottom:12px}
+.cd{display:grid;grid-template-columns:repeat(4,1fr);gap:10px}.cd div{background:#071030;border:1px solid var(--line);border-radius:14px;text-align:center;padding:12px 6px}
+.cd b{display:block;font:900 clamp(26px,4vw,40px) "Exo 2";color:var(--cy);line-height:1.1}.cd small{color:var(--mut);font-size:12px}
+.cdinfo{display:flex;justify-content:space-between;gap:8px;flex-wrap:wrap;color:var(--mut);font-size:13.5px;margin-top:12px}.cdinfo b{color:var(--tx)}
+.qtrack{display:flex;gap:8px}.qtrack input{flex:1}.qtrack .btn{padding:10px 18px}
+.chips{display:grid;grid-template-columns:repeat(3,1fr);gap:8px}
+.chip{display:flex;align-items:center;gap:8px;background:#071030;border:1px solid var(--line);border-left:3px solid var(--c);border-radius:12px;padding:9px 10px;color:var(--tx);font:600 13px Inter;cursor:pointer;text-align:left}.chip:hover{border-color:var(--c)}.chip span{font-size:18px}
+.qhead{display:flex;justify-content:space-between;align-items:baseline;gap:10px;flex-wrap:wrap}.qhead small{color:var(--mut);font-size:12.5px}
+.qsum{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;margin:4px 0 14px}.qsum div{background:#071030;border:1px solid var(--line);border-radius:14px;padding:10px 12px}.qsum b{display:block;font:900 24px "Exo 2"}.qsum small{color:var(--mut);font-size:12px}
+.qt{width:100%;border-collapse:collapse;font-size:13.5px}.qt th{color:var(--mut);font-weight:600;font-size:12px;text-align:right;padding:6px 6px;border-bottom:1px solid var(--line)}.qt th:first-child{text-align:left}
+.qt td{padding:8px 6px;border-bottom:1px solid #22336b77;text-align:right;white-space:nowrap}.qt td:first-child{text-align:left;white-space:normal}
+.qbar{height:6px;border-radius:6px;background:var(--line);margin-top:5px;overflow:hidden}.qbar i{display:block;height:100%;background:var(--c)}
+.full{color:var(--rd);font-weight:700}.left{color:var(--gr);font-weight:700}
+@media(max-width:900px){.dash{grid-template-columns:1fr}.chips{grid-template-columns:1fr 1fr}}
+@media(max-width:520px){.qsum b{font-size:20px}.qt .hm{display:none}}
+</style>
+<header class="hero" id="top"><div class="wrap">
+  <div class="topbar"><span class="org">🏛️ İnegöl İlçe Milli Eğitim Müdürlüğü · 3 Nisan 2027 · İnegöl/Bursa</span><span class="admin-b">👤 Yönetici: Levent Şanlı</span></div>
+  <div class="banner" id="posterBtn"><img src="afis.jpg" alt="İnegöl Ulusal Robot Yarışması 2027 afişi" width="1200" height="800"><span class="zoom">🔍 Büyüt</span></div>
+
+  <div class="dash">
+    <div style="display:grid;gap:18px;align-content:start">
+      <div class="panel">
+        <h3>⏱️ Yarışma gününe kalan süre</h3>
+        <div class="cd"><div><b id="cdD">–</b><small>Gün</small></div><div><b id="cdH">–</b><small>Saat</small></div><div><b id="cdM">–</b><small>Dakika</small></div><div><b id="cdS">–</b><small>Saniye</small></div></div>
+        <div class="cdinfo"><span>📅 <b>3 Nisan 2027</b> Cumartesi</span><span>📝 Başvuru: <b>4 Şubat – 15 Mart</b></span><span id="appState"></span></div>
+      </div>
+      <div class="panel">
+        <h3>🔎 Başvuru Takip Et</h3>
+        <div class="qtrack"><input id="hq" placeholder="Takip kodu · IRY27-XXXXX" style="text-transform:uppercase"><button class="btn btn-p" id="hqBtn">Sorgula</button></div>
+        <div style="display:flex;gap:8px;margin-top:12px;flex-wrap:wrap"><a class="btn btn-p" href="#basvuru">📝 Başvuru Yap</a><a class="btn btn-g" href="#surec">Yarışma Süreci</a></div>
+      </div>
+      <div class="panel">
+        <h3>🤖 Yarışma Kategorileri</h3>
+        <div class="chips" id="chips"></div>
+      </div>
+    </div>
+    <div class="panel">
+      <div class="qhead"><h3>📊 Kontenjan Durumu</h3><small id="qUpd">Canlı</small></div>
+      <div class="qsum"><div><b id="sApp" style="color:var(--cy)">0</b><small>Başvuran takım</small></div><div><b id="sLeft" style="color:var(--gr)">0</b><small>Kalan asil kontenjan</small></div><div><b id="sSchool" style="color:var(--go)">0</b><small>Başvuran okul</small></div></div>
+      <table class="qt"><thead><tr><th>Kategori</th><th>Başvuru</th><th class="hm">Asil</th><th>Kalan asil</th><th>Kalan yedek</th></tr></thead><tbody id="qBody"></tbody></table>
+      <p style="color:var(--mut);font-size:12px;margin:10px 0 0">Başvuru = gelen asil + yedek takım sayısı. Kesin liste, evrak kontrolü ve kura sonrası belirlenir.</p>
+    </div>
+  </div>
+</div></header>
+
+<style>
+.ann{background:linear-gradient(90deg,#27d3ff18,#a04bff22);border-block:1px solid var(--line)}
+.ann .wrap{display:flex;gap:14px;align-items:center;padding-block:14px;flex-wrap:wrap}.ann b{color:var(--go)}.ann span{color:var(--mut)}
+.pulse{width:10px;height:10px;border-radius:50%;background:var(--gr);box-shadow:0 0 0 0 #3be38b;animation:pl 1.8s infinite}@keyframes pl{to{box-shadow:0 0 0 12px #3be38b00}}
+</style>
+<div class="ann"><div class="wrap"><i class="pulse"></i><b id="annT">Duyuru</b><span id="annD"></span></div></div>
+
+<style>
+.about{display:grid;grid-template-columns:repeat(4,1fr);gap:16px}
+.ab{background:var(--card);border:1px solid var(--line);border-radius:var(--r);padding:22px}.ab .ic{font-size:30px}.ab h3{font-size:19px;margin:10px 0 6px}.ab p{color:var(--mut);margin:0;font-size:14.5px}
+.vals{display:flex;flex-wrap:wrap;gap:10px;margin-top:26px}.vals span{border:1px solid var(--line);border-radius:999px;padding:8px 16px;font-weight:600;font-size:14px;color:var(--mut)}
+@media(max-width:900px){.about{grid-template-columns:1fr 1fr}}@media(max-width:520px){.about{grid-template-columns:1fr}}
+</style>
+<section id="hakkinda"><div class="wrap">
+  <div class="eyebrow">Yarışma hakkında</div><h2 class="h2">Şeffaf, güvenli ve öğrenci odaklı bir yarışma</h2>
+  <p class="lead">Başvurular çevrim içi alınır; eğitim kademesine uygun kategoriler, açık teknik şartnameler, belge kontrolü, gerekli kategorilerde rapor değerlendirmesi, ilan edilmiş kura usulü, yarışma öncesi teknik ve güvenlik kontrolü ile şeffaf hakemlik ve itiraz süreci uygulanır.</p>
+  <div class="about">
+    <div class="ab"><div class="ic">🧠</div><h3>Kodla & Tasarla</h3><p>Robotik, kodlama, yapay zekâ, elektronik ve mekanik tasarım becerileri.</p></div>
+    <div class="ab"><div class="ic">🤝</div><h3>Takım Ruhu</h3><p>Danışman öğretmen eşliğinde iş birliği ve problem çözme.</p></div>
+    <div class="ab"><div class="ic">🛡️</div><h3>Güvenli Saha</h3><p>Batarya, elektrik, drone ve tahliye için yazılı güvenlik yönetmeliği.</p></div>
+    <div class="ab"><div class="ic">⚖️</div><h3>Adil Hakemlik</h3><p>Ortak puanlama ölçütleri, hakem formu ve itiraz hakkı.</p></div>
+  </div>
+  <div class="vals"><span>⚙️ Teknoloji</span><span>💡 Yenilik</span><span>👥 Takım Ruhu</span><span>🌱 Sürdürülebilirlik</span><span>🤲 Toplum Yararı</span></div>
+</div></section>
+
+<style>
+#kategoriler{background:var(--bg2)}
+.filters{display:flex;gap:8px;margin-bottom:24px;flex-wrap:wrap}.filters button{background:var(--card);border:1px solid var(--line);color:var(--mut);padding:9px 18px;border-radius:999px;font:600 14px Inter;cursor:pointer}.filters button.on{background:var(--cy);color:#04122c;border-color:var(--cy)}
+.cats{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+.cat{position:relative;background:var(--card);border:1px solid var(--line);border-radius:var(--r);padding:22px;cursor:pointer;transition:transform .15s,border-color .15s;overflow:hidden;text-align:left;color:inherit;font:inherit}
+.cat:hover{transform:translateY(-4px);border-color:var(--c)}.cat::before{content:"";position:absolute;inset:0 0 auto;height:4px;background:var(--c)}
+.cat .num{font:900 15px "Exo 2";color:var(--c);width:36px;height:36px;border-radius:50%;border:2px solid var(--c);display:grid;place-items:center}
+.cat .em{position:absolute;right:18px;top:16px;font-size:38px;opacity:.9}
+.cat h3{font-size:21px;margin:14px 0 6px}.cat p{color:var(--mut);font-size:14px;margin:0 0 14px;min-height:44px}
+.quota{display:flex;gap:16px;font-size:13px;color:var(--mut);border-top:1px solid var(--line);padding-top:12px;margin-top:12px}.quota b{color:var(--tx);font-size:15px}
+.more{color:var(--c);font-weight:700;font-size:13.5px;margin-top:10px;display:block}
+.note{background:#ffc83d14;border:1px solid #ffc83d44;border-radius:14px;padding:14px 18px;margin-top:22px;color:#ffe3a3;font-size:14.5px}
+@media(max-width:900px){.cats{grid-template-columns:1fr 1fr}}@media(max-width:600px){.cats{grid-template-columns:1fr}}
+</style>
+<section id="kategoriler"><div class="wrap">
+  <div class="eyebrow">9 kategori</div><h2 class="h2">Yarışma Kategorileri</h2>
+  <p class="lead">Her kategori kendi teknik şartnamesine sahiptir. Ayrıntılar, robot ölçüleri, süreler ve kontenjanlar için bir kategoriye dokunun.</p>
+  <div class="filters" id="filters"><button class="on" data-f="all">Tümü</button><button data-f="oo">Ortaokul (5–8)</button><button data-f="li">Lise (9–12)</button></div>
+  <div class="cats" id="cats"></div>
+  <div class="note">🏫 <b>Okul başına kural:</b> Bir okul her kategoride <b>en fazla 3 asil takım/robot</b> ile katılabilir ve aynı kategoride <b>en fazla 2 yedek takım/robot</b> ile yedek başvurusu yapabilir. Asil kontenjan dolmazsa boş kalan yerler, yedek başvuru yapan okul ve takımlar arasından <b>kura</b> ile belirlenir. <b>Serbest kategorilere yalnızca İnegöl'deki okullar</b> başvurabilir.</div>
+</div></section>
+
+<style>
+.tl{position:relative;display:grid;gap:0;margin-top:10px}
+.st{display:grid;grid-template-columns:150px 34px 1fr;gap:14px;align-items:start;padding-bottom:26px;position:relative}
+.st .d{text-align:right;font:700 14.5px "Exo 2";color:var(--mut);padding-top:5px}
+.st .dot{width:34px;height:34px;border-radius:50%;background:var(--card);border:2px solid var(--line);display:grid;place-items:center;font-size:15px;z-index:1}
+.st:not(:last-child) .dot::after{content:"";position:absolute;left:calc(150px + 14px + 16px);top:36px;bottom:0;width:2px;background:var(--line)}
+.st .c{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:13px 18px}.st h4{font-size:17px}.st p{margin:3px 0 0;color:var(--mut);font-size:14px}
+.st.done .dot{background:var(--gr);border-color:var(--gr);color:#04122c}.st.done h4{color:var(--mut)}
+.st.now .dot{background:var(--cy);border-color:var(--cy);color:#04122c;box-shadow:0 0 0 6px #27d3ff33}.st.now .c{border-color:var(--cy)}.st.now .d{color:var(--cy)}
+.st .badge{float:right;font-size:11.5px;font-weight:700;color:var(--cy)}
+@media(max-width:600px){.st{grid-template-columns:34px 1fr}.st .d{grid-column:2;text-align:left;order:-1;padding:0}.st .dot{grid-row:1/3}.st:not(:last-child) .dot::after{left:16px}}
+</style>
+<section id="surec"><div class="wrap">
+  <div class="eyebrow">2027 takvimi</div><h2 class="h2">Yarışma Süreci</h2>
+  <p class="lead">Takımlar bulundukları aşamayı buradan izleyebilir. Ara aşamaların kesin tarihleri MEB izin süreci tamamlandıktan sonra bu sayfada ilan edilecektir.</p>
+  <div class="tl" id="tl"></div>
+</div></section>
+
+<style>
+#basvuru{background:var(--bg2)}
+.form{background:var(--card);border:1px solid var(--line);border-radius:22px;padding:28px;max-width:940px}
+.steps{display:flex;gap:6px;margin-bottom:26px;flex-wrap:wrap}.steps span{flex:1;min-width:110px;text-align:center;padding:9px 6px;border-radius:12px;background:#ffffff08;color:var(--mut);font-size:13px;font-weight:700;border:1px solid transparent}
+.steps span.on{border-color:var(--cy);color:var(--cy);background:#27d3ff12}.steps span.ok{color:var(--gr)}
+.pane{display:none}.pane.on{display:block}.pane h3{font-size:22px;margin-bottom:4px}.pane .sub{color:var(--mut);font-size:14px;margin:0 0 18px}
+.grid2{display:grid;grid-template-columns:1fr 1fr;gap:14px}.grid3{display:grid;grid-template-columns:1fr 1fr 1fr;gap:12px}
+label{display:block;font-size:13px;font-weight:600;color:var(--mut);margin-bottom:5px}
+input,select,textarea{width:100%;background:#071030;border:1.5px solid var(--line);color:var(--tx);border-radius:11px;padding:11px 13px;font:15px Inter}input:focus,select:focus,textarea:focus{outline:none;border-color:var(--cy)}
+.err{border-color:var(--rd)!important}.msg{color:var(--rd);font-size:13.5px;margin-top:10px;min-height:20px}
+.nav-b{display:flex;justify-content:space-between;gap:10px;margin-top:22px}
+.team{border:1px solid var(--line);border-radius:16px;padding:16px;margin-bottom:14px;background:#071030aa}.team-h{display:flex;justify-content:space-between;align-items:center;margin-bottom:12px;gap:10px;flex-wrap:wrap}
+.team-h b{font:800 16px "Exo 2"}.rm{background:none;border:1px solid #ff5a5a66;color:var(--rd);border-radius:9px;padding:5px 11px;cursor:pointer;font:600 13px Inter}
+.counter{display:flex;gap:10px;margin-bottom:14px;flex-wrap:wrap}.counter span{font-size:13px;font-weight:700;padding:5px 12px;border-radius:999px;background:#ffffff0a}
+.chk{display:flex;gap:10px;align-items:flex-start;margin:10px 0;font-size:14.5px;color:var(--tx)}.chk input{width:20px;height:20px;flex:none;margin-top:2px;accent-color:var(--cy)}
+.ok-box{text-align:center;padding:20px 10px}.code{font:900 34px "Exo 2";letter-spacing:.06em;color:var(--go);background:#ffc83d12;border:1px dashed var(--go);border-radius:14px;padding:12px 18px;display:inline-block;margin:12px 0}
+.mode{font-size:12.5px;color:var(--mut);margin-top:14px}
+@media(max-width:700px){.grid2,.grid3{grid-template-columns:1fr}.form{padding:20px}}
+</style>
+<section id="basvuru"><div class="wrap">
+  <div class="eyebrow">Çevrim içi başvuru</div><h2 class="h2">Takım Başvurusu</h2>
+  <p class="lead">Başvuruyu okul adına danışman öğretmen veya kurum yetkilisi yapar. Bir başvuruda okulunuzun tüm takımlarını birlikte girersiniz: her kategoride en fazla 3 asil + 2 yedek takım. Başvuru sonunda size bir <b>takip kodu</b> verilir.</p>
+  <form class="form" id="f" novalidate>
+    <div class="steps" id="steps"><span>1 · Kurum</span><span>2 · Danışman</span><span>3 · Takımlar</span><span>4 · Onaylar</span></div>
+
+    <div class="pane" data-p="0">
+      <h3>Kurum bilgileri</h3><p class="sub">Okulunuzun resmi bilgilerini girin.</p>
+      <div class="grid2">
+        <div style="grid-column:1/-1"><label>Okul adı *</label><input name="okul" required placeholder="Örn. Atatürk Ortaokulu"></div>
+        <div><label>Kademe *</label><select name="kademe" required><option value="">Seçin</option><option value="oo">Ortaokul (5–8. sınıf)</option><option value="li">Lise (9–12. sınıf)</option></select></div>
+        <div><label>Kurum kodu</label><input name="kurumKodu" inputmode="numeric" placeholder="MEB kurum kodu"></div>
+        <div><label>İl *</label><input name="il" required placeholder="Bursa"></div>
+        <div><label>İlçe *</label><input name="ilce" required placeholder="İnegöl"></div>
+        <div><label>Kurum yetkilisi (müdür) *</label><input name="yetkili" required></div>
+        <div><label>Kurum telefonu *</label><input name="kurumTel" type="tel" required placeholder="0224 ..."></div>
+      </div>
+    </div>
+
+    <div class="pane" data-p="1">
+      <h3>Danışman öğretmen</h3><p class="sub">Takımlardan sorumlu öğretmen. Danışman değişikliği yalnızca yazılı/onaylı prosedürle yapılır.</p>
+      <div class="grid2">
+        <div><label>Ad soyad *</label><input name="danisman" required></div>
+        <div><label>Görev / branş *</label><input name="gorev" required placeholder="Bilişim Teknolojileri Öğretmeni"></div>
+        <div><label>Cep telefonu *</label><input name="danTel" type="tel" required placeholder="05.."></div>
+        <div><label>E-posta *</label><input name="danMail" type="email" required></div>
+      </div>
+    </div>
+
+    <div class="pane" data-p="2">
+      <h3>Takımlar ve kategoriler</h3><p class="sub">Her takım için kategori, başvuru türü, robot ve öğrenci bilgilerini girin. Bir öğrenci yalnızca bir takımda yer alabilir.</p>
+      <div class="counter" id="counter"></div>
+      <div id="teams"></div>
+      <button type="button" class="btn btn-g" id="addTeam">＋ Takım ekle</button>
+    </div>
+
+    <div class="pane" data-p="3">
+      <h3>Onaylar ve taahhütler</h3><p class="sub">Belgelerin aslı yarışma günü teknik kontrolde teslim edilir; Serbest kategori proje raporu ayrıca e-posta ile gönderilir.</p>
+      <label class="chk"><input type="checkbox" name="c1" required> Kategori şartnamelerini okudum; robotlarımız teknik ve güvenlik kurallarına uygundur.</label>
+      <label class="chk"><input type="checkbox" name="c2" required> 18 yaş altındaki tüm öğrenciler için veli/yasal temsilci izin formlarını (EK-4) aldık ve teslim edeceğiz.</label>
+      <label class="chk"><input type="checkbox" name="c3" required> KVKK aydınlatma metnini okudum; başvuru verilerinin yalnızca yarışma organizasyonu için işlenmesini kabul ediyorum.</label>
+      <label class="chk"><input type="checkbox" name="c4" required> Başvurudaki bilgilerin doğruluğundan kurumumuz sorumludur; taahhütnameyi (EK-7) kabul ediyorum.</label>
+      <div style="margin-top:14px"><label>Fotoğraf / video çekimi tercihi</label><select name="gorsel"><option value="evet">Veli izni olan öğrenciler görüntülenebilir</option><option value="hayir">Öğrencilerimiz görüntülenmesin</option></select></div>
+      <div style="margin-top:14px"><label>Not (isteğe bağlı)</label><textarea name="not" rows="3" placeholder="Organizasyona iletmek istedikleriniz"></textarea></div>
+    </div>
+
+    <div class="pane" data-p="4"><div class="ok-box">
+      <div style="font-size:54px">🎉</div><h3>Başvurunuz alındı!</h3>
+      <p class="sub" style="margin:8px auto 0;max-width:520px">Takip kodunuzu not edin. Başvurunuzun durumunu <a href="#takip">Başvuru Takip</a> bölümünden izleyebilirsiniz.</p>
+      <div class="code" id="codeOut">—</div><br>
+      <button type="button" class="btn btn-g" id="copyCode">Kodu kopyala</button>
+      <a class="btn btn-p" href="#takip">Durumu görüntüle</a>
+    </div></div>
+
+    <div class="msg" id="fmsg"></div>
+    <div class="nav-b" id="navB"><button type="button" class="btn btn-g" id="prev">← Geri</button><button type="button" class="btn btn-p" id="next">Devam →</button></div>
+    <div class="mode" id="modeNote"></div>
+  </form>
+</div></section>
+
+<style>
+.track{display:grid;grid-template-columns:380px 1fr;gap:22px;align-items:start}
+.tbox{background:var(--card);border:1px solid var(--line);border-radius:var(--r);padding:22px}
+.res-h{display:flex;justify-content:space-between;gap:10px;flex-wrap:wrap;align-items:center;margin-bottom:14px}.res-h h3{font-size:22px}
+.stat{font-weight:800;font-size:13px;padding:5px 12px;border-radius:999px}
+.prog{display:grid;grid-template-columns:repeat(7,1fr);gap:6px;margin:16px 0 20px}.prog div{text-align:center;font-size:11.5px;color:var(--mut);font-weight:600}
+.prog div::before{content:"";display:block;height:6px;border-radius:6px;background:var(--line);margin-bottom:7px}.prog .ok::before{background:var(--gr)}.prog .cur::before{background:var(--cy)}.prog .cur{color:var(--cy)}
+.rows{display:grid;gap:8px}.row{display:flex;justify-content:space-between;gap:12px;align-items:center;background:#071030aa;border:1px solid var(--line);border-radius:12px;padding:11px 14px;flex-wrap:wrap}.row small{color:var(--mut)}
+.empty{color:var(--mut);text-align:center;padding:30px 10px}
+.hist{margin-top:16px;font-size:13.5px;color:var(--mut)}.hist div{padding:4px 0;border-bottom:1px dashed var(--line)}
+@media(max-width:860px){.track{grid-template-columns:1fr}.prog{grid-template-columns:repeat(4,1fr)}}
+</style>
+<section id="takip"><div class="wrap">
+  <div class="eyebrow">Başvurum</div><h2 class="h2">Başvuru Takip</h2>
+  <p class="lead">Takip kodunuzla başvurunuzun hangi aşamada olduğunu, takımlarınızın asil/yedek durumunu ve organizasyonun notlarını görün.</p>
+  <div class="track">
+    <div class="tbox">
+      <label>Takip kodu</label><input id="tq" placeholder="IRY27-XXXXX" style="text-transform:uppercase">
+      <button class="btn btn-p" id="tqBtn" style="width:100%;justify-content:center;margin-top:12px">Sorgula</button>
+      <p style="color:var(--mut);font-size:13.5px;margin:14px 0 0">Durumlar: Alındı → Evrak Kontrolü → Ön Değerlendirme → Asil/Yedek Liste → Kura → Kesin Kayıt → Teknik Kontrol. <b style="color:var(--go)">Eksik evrak</b> durumundaki başvurular, ilan edilen süre içinde tamamlanmazsa kesin listeye alınmaz.</p>
+    </div>
+    <div class="tbox" id="tres"><div class="empty">🔎 Sonuç burada görünecek.</div></div>
+  </div>
+</div></section>
+
+<style>
+.kgrid{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}
+.kc{background:var(--card);border:1px solid var(--line);border-top:3px solid var(--c);border-radius:16px;padding:16px;cursor:pointer;text-align:left;color:inherit;font:inherit}
+.kc h4{font-size:16px}.kc small{color:var(--mut)}.kc .ks{margin-top:8px;font-size:13px;font-weight:700}
+.tut{white-space:pre-wrap;background:#071030;border:1px solid var(--line);border-radius:12px;padding:14px;font:13px/1.55 ui-monospace,Menlo,monospace;color:var(--tx);max-height:50vh;overflow:auto}
+@media(max-width:860px){.kgrid{grid-template-columns:1fr 1fr}}@media(max-width:520px){.kgrid{grid-template-columns:1fr}}
+</style>
+<section id="kura"><div class="wrap">
+  <div class="eyebrow">Şeffaf kura</div><h2 class="h2">Kura Sonuçları</h2>
+  <p class="lead">Asil kontenjanı dolmayan kategorilerde boş yerler, yedek başvuru yapan okul ve takımlar arasından kura ile belirlenir. Kura tutanakları çekildiği anda burada yayımlanır; öğrenci isimleri gösterilmez.</p>
+  <div class="kgrid" id="kgrid"></div>
+</div></section>
+<div class="modal" id="kuraModal"><div class="mbox"><button class="mx" data-close>✕</button><div id="kuraBody"></div></div></div>
+
+<style>
+#kurallar{background:var(--bg2)}
+.tabs{display:flex;gap:6px;flex-wrap:wrap;margin-bottom:18px}.tabs button{background:var(--card);border:1px solid var(--line);color:var(--mut);padding:9px 16px;border-radius:12px;font:600 14px Inter;cursor:pointer}.tabs button.on{color:var(--tx);border-color:var(--pu);background:#a04bff22}
+.tp{display:none;background:var(--card);border:1px solid var(--line);border-radius:var(--r);padding:26px}.tp.on{display:block}
+.tp ul{margin:0;padding-left:20px;color:var(--tx)}.tp li{margin:7px 0}.tp p{color:var(--mut)}
+.tbl{width:100%;border-collapse:collapse;font-size:14.5px}.tbl th,.tbl td{text-align:left;padding:10px 12px;border-bottom:1px solid var(--line)}.tbl th{color:var(--mut);font-weight:600;font-size:13px}
+.bar{display:grid;grid-template-columns:150px 1fr 44px;gap:12px;align-items:center;margin:10px 0;font-size:14.5px}.bar i{display:block;height:14px;border-radius:7px;background:linear-gradient(90deg,var(--cy),var(--pu))}.bar b{text-align:right}
+.warn{color:#ffb4b4;background:#ff5a5a12;border:1px solid #ff5a5a44;border-radius:14px;padding:16px 18px}
+.prize{display:grid;grid-template-columns:repeat(4,1fr);gap:12px}.prize div{background:#071030;border:1px solid var(--line);border-radius:14px;padding:18px;text-align:center}.prize div b{display:block;font:900 22px "Exo 2";margin-top:4px}
+@media(max-width:700px){.prize{grid-template-columns:1fr 1fr}.bar{grid-template-columns:110px 1fr 36px}}
+</style>
+<section id="kurallar"><div class="wrap">
+  <div class="eyebrow">Şartname özeti</div><h2 class="h2">Kurallar ve Yönetmelik</h2>
+  <p class="lead">Aşağıdaki özet bilgilendirme amaçlıdır; bağlayıcı olan, teknik kurul tarafından onaylanıp yayımlanan kategori şartnameleridir.</p>
+  <div class="tabs" id="tabs">
+    <button class="on" data-t="0">Katılım</button><button data-t="1">Teknik</button><button data-t="2">Güvenlik</button><button data-t="3">Puanlama</button><button data-t="4">İtiraz & Disiplin</button><button data-t="5">Ödüller</button><button data-t="6">KVKK & Veli İzni</button>
+  </div>
+  <div class="tp on"><ul>
+    <li>Katılım seviyesi her kategorinin kılavuzunda belirtilir (Ortaokul 5–8, Lise 9–12).</li>
+    <li>Takım ve danışman bilgileri eksiksiz olmalıdır.</li>
+    <li>18 yaş altı öğrenciler için veli/yasal temsilci izni alınır.</li>
+    <li>Bir öğrenci birden fazla takımda/kategoride yer alamaz.</li>
+    <li>Başvurudaki belgelerin doğruluğundan kurum sorumludur.</li>
+    <li>Robot uygunluğu yarışma günü teknik kontrolde ayrıca doğrulanır.</li>
+    <li>Bir okul her kategoride en fazla 3 asil takım/robot ile katılır; aynı kategoride en fazla 2 yedek takım/robot ile yedek başvurusu yapabilir.</li>
+    <li>Asil kontenjan dolmazsa boş yerler yedek başvurular arasından kura ile doldurulur; asil başvuru kontenjanı aşarsa asil liste de kura ile belirlenir. Kurada önce her okulun bir takımı yerleştirilir (okul eşitliği), sonra ikinci takımlara geçilir.</li>
+    <li>Kura yalnızca uygunluğu kabul edilmiş takımlar arasındaki kontenjan fazlasını çözmek için kullanılır.</li>
+  </ul></div>
+  <div class="tp"><ul>
+    <li>Ölçü ve ağırlık sınırları kategoriye göre belirlenir.</li>
+    <li>Bataryalar sağlam ve güvenli olmalıdır; açıkta tehlikeli kablo bağlantısı bulunamaz.</li>
+    <li>Ana güç kesici ve uygun koruma sistemi bulunmalıdır.</li>
+    <li>Kesici, delici, yanıcı veya patlayıcı düzenekler yasaktır.</li>
+    <li>Yarışma sırasında gizli dış müdahale yasaktır; internet/cloud yalnızca izin verilen kategorilerde kullanılabilir.</li>
+    <li>Kopya robot, yazılım veya rapor kullanımı yasaktır.</li>
+    <li>Teknik kontrolden geçmeyen robot yarışamaz.</li>
+  </ul></div>
+  <div class="tp"><table class="tbl"><tr><th>Alan</th><th>Tedbir</th></tr>
+    <tr><td>Elektrik</td><td>İzolasyon, uygun kablo, anahtar ve koruma</td></tr><tr><td>Batarya</td><td>Hasarlı/şişmiş batarya yasağı; kontrollü şarj</td></tr>
+    <tr><td>Yangın</td><td>Söndürme ekipmanı ve açık çıkışlar</td></tr><tr><td>Saha</td><td>Takım / seyirci / yarışma alanı ayrımı</td></tr>
+    <tr><td>Drone</td><td>Koruma ağı, uçuş koridoru, acil durdurma, pervane kafesi</td></tr><tr><td>İlk yardım</td><td>Sorumlu personel ve erişilebilir nokta</td></tr>
+    <tr><td>Tahliye</td><td>Toplanma alanı ve görevli listesi</td></tr></table></div>
+  <div class="tp"><p style="margin-top:0">Genel değerlendirme ölçütleri (100 puan). Kategoriye özel puan tabloları teknik şartnamelerde ayrıca düzenlenir.</p><div id="bars"></div></div>
+  <div class="tp"><ul>
+    <li>İtiraz yalnızca takım sorumlusu (danışman) tarafından, şartnamede ilan edilen süre içinde yapılır.</li>
+    <li>Hakem formu, video ve teknik kontrol kaydı incelenebilir.</li>
+    <li>Hakeme baskı, tehdit veya hakaret disiplin ihlalidir.</li>
+    <li>Kasıtlı saha/robot zararı, teknik hile, gizli uzaktan kontrol ve güvenlik ihlali diskalifikasyon sebebidir.</li>
+  </ul></div>
+  <div class="tp"><div class="prize"><div>🥇<b>1.</b>Her kategoride</div><div>🥈<b>2.</b>Her kategoride</div><div>🥉<b>3.</b>Her kategoride</div><div>📜<b>Belge</b>Tüm katılımcılara</div></div><p style="margin-bottom:0">Ödüller organizasyon komitesince belirlenecek maddi ve/veya manevi teşviklerden oluşur; ayrıntılar ilan edilecektir.</p></div>
+  <div class="tp"><ul>
+    <li>Kişisel veriler yalnızca yarışma amacıyla, sınırlı biçimde işlenir; saklama süresi ve erişim yetkilileri belirlenir.</li>
+    <li>18 yaş altı katılımcılar için veli/yasal temsilci izni alınır.</li>
+    <li>Fotoğraf/video kullanım amacı ayrıca belirtilir; görüntülenmek istemeyen öğrencilerin tercihi uygulanır.</li>
+    <li>Veri sahibi başvuruları için iletişim kanalı: <span class="mailT"></span></li>
+  </ul></div>
+  <div class="warn" style="margin-top:20px"><b>Sorumluluk beyanı:</b> İnegöl Robot Yarışmasında yarışmacıların teslim ettiği herhangi bir üründen veya yarışmacıdan kaynaklanan yaralanma ya da hasardan ve yarışmacıların üçüncü kişilere verdiği zararlardan organizasyon yetkilileri sorumlu değildir. İnegöl İlçe Milli Eğitim Müdürlüğü şartnamede değişiklik yapma hakkını saklı tutar.</div>
+</div></section>
+
+<style>
+.faq{max-width:860px}.faq details{background:var(--card);border:1px solid var(--line);border-radius:14px;margin-bottom:10px;padding:0 20px}
+.faq summary{cursor:pointer;padding:16px 0;font-weight:700;list-style:none;display:flex;justify-content:space-between;gap:10px}.faq summary::after{content:"+";color:var(--cy);font-size:22px;line-height:1}.faq details[open] summary::after{content:"–"}
+.faq details p{color:var(--mut);margin:0 0 16px}
+</style>
+<section id="sss"><div class="wrap">
+  <div class="eyebrow">Merak edilenler</div><h2 class="h2">Sıkça Sorulan Sorular</h2>
+  <div class="faq">
+    <details><summary>Kimler başvurabilir?</summary><p>Türkiye genelindeki ortaokul (5–8. sınıf) ve lise (9–12. sınıf) öğrencileri, okulları adına bir danışman öğretmen eşliğinde başvurabilir. Serbest (proje) kategorilerine yalnızca İnegöl'deki okullar katılabilir.</p></details>
+    <details><summary>Bir okul bir kategoride kaç takımla katılabilir?</summary><p>Her kategoride en fazla 3 asil takım/robot ve 2 yedek takım/robot. Asil kontenjan dolmazsa boş yerler yedek başvurular arasından kura ile belirlenir.</p></details>
+    <details><summary>Kura nasıl yapılır?</summary><p>Kura, kura komisyonu tarafından tutanakla yapılır. Önce her okulun birer takımı sırayla yerleştirilir, böylece bir okulun tüm boş yerleri alması önlenir; sonra ikinci takımlara geçilir. Kurada asile alınamayan takımlar yedek sıra numarası alır. Sonuçlar bu sayfadaki Kura Sonuçları bölümünde ve Başvuru Takip ekranında yayımlanır.</p></details>
+    <details><summary>Başvuru ücreti var mı?</summary><p>Ücret bilgisi kesinleştiğinde bu sayfada duyurulacaktır.</p></details>
+    <details><summary>Hazır robot setleri kullanılabilir mi?</summary><p>Temel Çizgi İzleyen kategorisinde LEGO, VEX, mBot gibi hazır setlerle katılım mümkündür. Diğer kategorilerdeki kısıtlar kendi şartnamelerinde belirtilir.</p></details>
+    <details><summary>Kontenjan dolarsa ne olur?</summary><p>Uygunluğu kabul edilmiş takımlar arasında kontenjan fazlası, önceden ilan edilen kura ile belirlenir. Kura tutanakla kayıt altına alınır ve sonuç Başvuru Takip ekranında görünür.</p></details>
+    <details><summary>Yarışma günü ne getirmeliyiz?</summary><p>Robotunuz, yedek batarya ve parçalar, imzalı veli izin formları ve taahhütname. Serbest kategoride ayrıca proje posteri getirilmesi zorunludur.</p></details>
+    <details><summary>Başvurumda eksik evrak görünüyor, ne yapmalıyım?</summary><p>Takip ekranındaki organizasyon notunu okuyun ve eksik belgeyi ilan edilen süre içinde tamamlayın. Süresinde tamamlanmayan başvurular kesin listeye alınmaz.</p></details>
+  </div>
+</div></section>
+
+<style>
+#iletisim{background:var(--bg2)}
+.ct{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}.ct div{background:var(--card);border:1px solid var(--line);border-radius:var(--r);padding:22px}.ct b{display:block;font:800 17px "Exo 2";margin:8px 0 4px}.ct span{color:var(--mut);font-size:14.5px;word-break:break-word}
+footer{padding:30px 0;color:var(--mut);font-size:13.5px;border-top:1px solid var(--line)}footer .wrap{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
+@media(max-width:800px){.ct{grid-template-columns:1fr}}
+</style>
+<section id="iletisim"><div class="wrap">
+  <div class="eyebrow">Bize ulaşın</div><h2 class="h2">İletişim</h2>
+  <div class="ct">
+    <div>🏛️<b>Düzenleyen</b><span>İnegöl İlçe Milli Eğitim Müdürlüğü<br>İnegöl / Bursa</span></div>
+    <div>✉️<b>E-posta</b><span class="mailT"></span><br><span>Serbest kategori proje raporları bu adrese gönderilir.</span></div>
+    <div>📍<b>Yarışma yeri</b><span>İnegöl Kapalı Spor Salonu ve Kongre Merkezi<br>3 Nisan 2027, Cumartesi</span></div>
+  </div>
+</div></section>
+<footer><div class="wrap"><span>© 2027 İnegöl Ulusal Robot Yarışması · İnegöl İlçe Milli Eğitim Müdürlüğü</span><span>Takvim ve şartnameler MEB izin süreci sonrası güncellenebilir. · <a href="#" id="adminLink" style="color:var(--mut)">Yönetici: Levent Şanlı</a></span></div></footer>
+
+<style>
+.modal{position:fixed;inset:0;background:#02051099;backdrop-filter:blur(6px);z-index:100;display:none;align-items:center;justify-content:center;padding:18px}.modal.on{display:flex}
+.mbox{background:var(--bg2);border:1px solid var(--line);border-radius:22px;max-width:760px;width:100%;max-height:88vh;overflow:auto;padding:28px;position:relative}
+.mx{position:absolute;right:16px;top:14px;background:#ffffff10;border:0;color:var(--tx);width:36px;height:36px;border-radius:50%;font-size:18px;cursor:pointer}
+.mbox h3{font-size:26px;margin:8px 0 6px}.mbox h4{font-size:15px;color:var(--cy);margin:18px 0 6px;text-transform:uppercase;letter-spacing:.06em}.mbox ul{margin:0;padding-left:20px}.mbox li{margin:5px 0}
+.spec{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;margin-top:14px}.spec div{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:10px 12px}.spec small{color:var(--mut);font-size:12px;display:block}.spec b{font-size:14.5px}
+.imgm .mbox{max-width:1100px;padding:10px}.imgm img{width:100%;border-radius:14px;display:block}
+.adm table{width:100%;border-collapse:collapse;font-size:13.5px}.adm td,.adm th{padding:8px;border-bottom:1px solid var(--line);text-align:left;vertical-align:top}.adm select,.adm input{padding:6px 8px;font-size:13px}
+@media(max-width:600px){.spec{grid-template-columns:1fr 1fr}}
+</style>
+<div class="modal" id="catModal"><div class="mbox"><button class="mx" data-close>✕</button><div id="catBody"></div></div></div>
+<div class="modal imgm" id="imgModal"><div class="mbox"><button class="mx" data-close>✕</button><img src="afis.jpg" alt="Yarışma afişi"></div></div>
+<div class="modal adm" id="admModal"><div class="mbox" style="max-width:1100px"><button class="mx" data-close>✕</button><h3>Yönetici Paneli · Başvurular</h3><p style="color:var(--go);margin:4px 0 0;font-weight:700">👤 Yönetici: Levent Şanlı</p><p style="color:var(--mut);margin-top:4px">Durum ve asil/yedek kararlarını buradan güncelleyin; takımlar değişikliği takip ekranında görür.</p><div id="admBody"></div></div></div>
+
+<script src="https://www.gstatic.com/firebasejs/10.12.2/firebase-app-compat.js"></script>
+<script src="https://www.gstatic.com/firebasejs/10.12.2/firebase-auth-compat.js"></script>
+<script src="https://www.gstatic.com/firebasejs/10.12.2/firebase-firestore-compat.js"></script>
+<script src="firebase-config.js"></script>
+<script>
+const MAIL="info@inegolrobotyarismalari.com";
+document.querySelectorAll(".mailT").forEach(e=>e.textContent=MAIL);
+const $=s=>document.querySelector(s),$$=s=>[...document.querySelectorAll(s)];
+const esc=s=>String(s??"").replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+
+/* ---------- Kategoriler (PDF teknik şartnamelerinden) ---------- */
+const CATS=[
+ {id:"temel",n:1,name:"Temel Çizgi İzleyen",lv:"oo",em:"🏎️",c:"#27d3ff",q:[100,50],s:"Beyaz pist üzerindeki siyah çizgiyi en kısa sürede, en az cezayla takip et.",
+  spec:[["Robot","Otonom"],["Süre","Koşu başına en fazla 3 dk"],["Pist","400 mm yol, 18 mm bant"]],
+  d:["Robotlar otonom olmak zorundadır; LEGO, VEX, mBot gibi hazır setlerle katılım mümkündür.","Yol tutuşunu artıran vakum, fan vb. ekstra mekanizmalar yasaktır.","Parkur mat beyaz 3 mm dekota üzerine siyah bantla oluşturulur; viraj yarıçapı 50 cm'dir.","Pistin tam ölçüsü önceden açıklanmaz; robotlar başlangıç çizgisinin gerisinden hakem işaretiyle başlar.","1 adet 3 dakikalık teknik mola hakkı vardır; çağrıdan sonra 3 dk içinde alanda olmayan robot diskalifiye edilir."]},
+ {id:"toz",n:2,name:"Tozkoparan",lv:"oo",em:"🎯",c:"#ff9a3d",q:[50,50],s:"Siyah parkurda beyaz çizgiyi izle, renkli bölgeyi algıla, hedefe ok at ve bitişe ulaş.",
+  spec:[["Robot","Otonom"],["Kapı ölçüsü","Maks. 600 mm gen. · 250 mm yük."],["Format","4 tur, puan sıralaması"]],
+  d:["Robot siyah parkur üzerindeki beyaz çizgileri takip eder, renkli bölgede puanlı hedefe ok atışı yapar ve bitiş noktasına ulaşır.","Ağırlık sınırı yoktur; robot (ok mekanizması dahil) başlangıç ve bitiş kapılarından geçebilmelidir.","Yarışma 4 tur üzerinden yapılır; 3. tur sonunda toplam puana göre ilk 16 final turuna kalır.","Her tur sonunda toplam puan sıralaması yayımlanır."]},
+ {id:"futbol",n:3,name:"Futbol Robotu",lv:"oo",em:"⚽",c:"#3be38b",q:[100,50],s:"Uzaktan kumandalı robotlarla takım halinde gol at, maçı kazan.",
+  spec:[["Takım","2 öğrenci + danışman"],["Robot","Maks. 25×20 cm, 1 kg"],["Maç","5 dakika"]],
+  d:["Takımlar 2 kişiden oluşur ve bir danışman öğretmen eşliğinde katılır.","Bir robotu yarışma süresince yalnızca bir kişi kullanabilir; bir kişi yalnızca bir robotla yarışabilir.","Robotlar en fazla 25 cm boy, 20 cm en ve 1 kg olmalıdır.","Her müsabaka 5 dakika sürer; centilmenliğe aykırı davranış hakem kararıyla yarışma dışı kalmaya yol açar."]},
+ {id:"hizli",n:4,name:"Hızlı Çizgi İzleyen",lv:"li",em:"⚡",c:"#ff3d8b",q:[100,50],s:"Keskin dönüşlü parkuru hız ve kararlılık dengesiyle en kısa sürede tamamla.",
+  spec:[["Ölçü","250×250×60 mm test kutusu"],["Haberleşme","Wi-Fi/Bluetooth/RF yasak"],["Enerji","Yalnızca pil/batarya"]],
+  d:["Robotlar siyah zeminde beyaz, beyaz zeminde siyah hattı veya çizgisiz yolu otonom olarak takip eder.","Robot 250 × 250 × 60 mm test kutusuna sığmalıdır; ağırlık dikkate alınmaz ama piste zarar veren robot kabul edilmez.","DC motor, IR/optik sensör ve mikrodenetleyici kullanılır; harici güç ve kablolu besleme yasaktır.","Pist dışı cezası uygulanır; en iyi geçerli süre dereceyi belirler."]},
+ {id:"sumo",n:5,name:"Mini Sumo",lv:"li",em:"🥋",c:"#a04bff",q:[100,50],s:"77 cm'lik dohyoda rakibi alan dışına it; 3 rauntta 2 etkin puanı alan kazanır.",
+  spec:[["Ölçü","10×10 cm (yükseklik serbest)"],["Ağırlık","Maks. 500 g"],["Maç","3 × 1 dk raunt"]],
+  d:["Dohyo 77 cm çapında, 18 mm yüksekliğinde MDF dairedir; kenarında 2,5 cm beyaz çizgi bulunur.","Robot 10 × 10 cm tabana sığmalı, en fazla 500 g olmalıdır (%1 tolerans).","Hakem iki robotu kumandayla aynı anda başlatır; başlatma/durdurma devresi yarışmacılarca temin edilir.","Her robot için bir operatör ve bir yardımcı kayıt olabilir; koruyucu gözlük ve eldiven yarışmacının sorumluluğundadır."]},
+ {id:"labirent",n:6,name:"Labirent Ustası",lv:"li",em:"🧩",c:"#27b4ff",q:[100,50],s:"Otonom robotunla labirentin çıkışını en kısa sürede bul.",
+  spec:[["Ölçü","Maks. 30×30 cm"],["Süre","Robot başına 5 dk"],["Robot","Otonom"]],
+  d:["Robotlar en fazla 30 cm genişlik ve 30 cm uzunlukta olmalıdır; yükseklik ve ağırlık sınırı yoktur.","Her robotun yarışmak için toplam 5 dakikası vardır; süre süreölçerle tutulur.","Robotlar başlangıç saatinde hazır olmalıdır; duyuru en geç 10 dakika önce yapılır.","Sıcaklık, nem ve aydınlatma gibi çevre koşulları hesaba katılmalıdır."]},
+ {id:"drone",n:7,name:"Drone Futbolu",lv:"ol",em:"🚁",c:"#ff5ad1",q:[50,50],s:"2 forvet ve 1 defans drone ile kafes sahada rakip halkasından gol at.",
+  spec:[["Takım","3 drone (2 forvet + 1 defans)"],["Maç","3 dk (180 sn)"],["Güvenlik","Pervane kafesi zorunlu"]],
+  d:["Her takım aynı anda sahada 3 drone ile yarışır: 2 forvet, 1 defans.","Defans drone'unun gol atması durumunda rakip takıma 1 penaltı yazılır.","Her maç 3 dakika sürer.","Drone'larda koruyucu pervane kafesi bulunmalı; güvenlik kontrolünden geçmeyen drone yarışa alınmaz."]},
+ {id:"serbest-oo",n:8,name:"Serbest Proje (Ortaokul)",lv:"oo",em:"🌱",c:"#7be35b",q:[20,50],local:true,s:"Özgün projeni stantta jüriye ve ziyaretçilere sergile. Yalnızca İnegöl'deki ortaokullar.",
+  spec:[["Ölçü","Sınır yok"],["Rapor","Amaç-yöntem-test-sonuç"],["Sergi","Stant + poster zorunlu"]],
+  d:["Bu kategoriye yalnızca İnegöl'deki ortaokullar başvurabilir.","Ön kayıttan sonra proje raporu "+MAIL+" adresine gönderilir.","Ürünün fiziksel olarak sergilenmesi ve tanıtım posteri getirilmesi zorunludur.","Değerlendirmede özgünlük, sosyal fayda ve yenilikçilik öne çıkar."]},
+ {id:"serbest-li",n:9,name:"Serbest Proje (Lise)",lv:"li",em:"🛠️",c:"#ffc83d",q:[20,50],local:true,s:"Özgün projeni stantta jüriye ve ziyaretçilere sergile. Yalnızca İnegöl'deki liseler.",
+  spec:[["Ölçü","Sınır yok"],["Rapor","Amaç-yöntem-test-sonuç"],["Sergi","Stant + poster zorunlu"]],
+  d:["Bu kategoriye yalnızca İnegöl'deki liseler başvurabilir.","Ön kayıttan sonra proje raporu "+MAIL+" adresine gönderilir.","Ürünün fiziksel olarak sergilenmesi ve tanıtım posteri getirilmesi zorunludur.","Değerlendirmede özgünlük, sosyal fayda ve yenilikçilik öne çıkar."]}
+];
+const LV={oo:["Ortaokul","t-oo"],li:["Lise","t-li"],ol:["Ortaokul – Lise","t-ol"]};
+const fits=(c,k)=>c.lv==="ol"||c.lv===k;
+function renderCats(f="all"){
+  $("#cats").innerHTML=CATS.filter(c=>f==="all"||fits(c,f)).map(c=>`<button class="cat" style="--c:${c.c}" data-id="${c.id}">
+   <span class="em">${c.em}</span><span class="num">${c.n}</span><h3>${c.name}</h3><span class="tag ${LV[c.lv][1]}">${LV[c.lv][0]}</span>${c.local?' <span class="tag" style="background:#ff5a5a22;color:#ff9b9b">Yalnızca İnegöl</span>':""}
+   <p style="margin-top:10px">${c.s}</p><div class="quota"><span>Asil <b>${c.q[0]}</b></span><span>Yedek <b>${c.q[1]}</b></span></div><span class="more">Şartnameyi incele →</span></button>`).join("");
+}
+renderCats();
+$("#chips").innerHTML=CATS.map(c=>`<button class="chip" style="--c:${c.c}" data-id="${c.id}"><span>${c.em}</span>${c.name}</button>`).join("");
+$("#chips").onclick=e=>{const b=e.target.closest(".chip");if(b)openCat(b.dataset.id)};
+$("#hqBtn").onclick=()=>{$("#tq").value=$("#hq").value;document.getElementById("takip").scrollIntoView();$("#tqBtn").click()};
+$("#hq").addEventListener("keydown",e=>{if(e.key==="Enter")$("#hqBtn").click()});
+$("#filters").onclick=e=>{const b=e.target.closest("button");if(!b)return;$$("#filters button").forEach(x=>x.classList.toggle("on",x===b));renderCats(b.dataset.f)};
+$("#cats").onclick=e=>{const b=e.target.closest(".cat");if(b)openCat(b.dataset.id)};
+function openCat(id){const c=CATS.find(x=>x.id===id);
+ $("#catBody").innerHTML=`<div style="font-size:44px">${c.em}</div><span class="tag ${LV[c.lv][1]}">${LV[c.lv][0]}</span><h3>${c.n}. ${c.name}</h3><p style="color:var(--mut);margin:0">${c.s}</p>
+ <div class="spec">${c.spec.map(s=>`<div><small>${s[0]}</small><b>${s[1]}</b></div>`).join("")}</div>
+ <h4>Öne çıkan kurallar</h4><ul>${c.d.map(x=>`<li>${esc(x)}</li>`).join("")}</ul>
+ <h4>Kontenjan</h4><p style="margin:0">Asil: <b>${c.q[0]}</b> · Yedek: <b>${c.q[1]}</b> takım</p>
+ <h4>Değerlendirme</h4><p style="margin:0;color:var(--mut)">Görev 40 · Süre 20 · Teknik 15 · Tasarım 10 · Yenilik 10 · Güvenlik 5. Kesin ölçüler ve saha çizimleri teknik kurul onayıyla yayımlanacaktır.</p>
+ <div style="margin-top:22px"><a class="btn btn-p" href="#basvuru" data-close>Bu kategoriye başvur →</a></div>`;
+ $("#catModal").classList.add("on")}
+$$(".modal").forEach(m=>m.addEventListener("click",e=>{if(e.target===m||e.target.closest("[data-close]"))m.classList.remove("on")}));
+document.addEventListener("keydown",e=>{if(e.key==="Escape")$$(".modal").forEach(m=>m.classList.remove("on"))});
+$("#posterBtn").onclick=()=>$("#imgModal").classList.add("on");
+$("#burger").onclick=()=>$("#menu").classList.toggle("open");$$("#menu a").forEach(a=>a.onclick=()=>$("#menu").classList.remove("open"));
+
+/* ---------- Geri sayım & duyuru ---------- */
+const D=(s)=>new Date(s+"T00:00:00+03:00");
+const OPEN=D("2027-02-04"),CLOSE=new Date("2027-03-15T23:59:59+03:00"),RACE=new Date("2027-04-03T09:00:00+03:00");
+function tick(){const now=new Date();const ms=Math.max(0,RACE-now);const p=n=>String(n).padStart(2,"0");
+ $("#cdD").textContent=Math.floor(ms/864e5);$("#cdH").textContent=p(Math.floor(ms/36e5)%24);$("#cdM").textContent=p(Math.floor(ms/6e4)%60);$("#cdS").textContent=p(Math.floor(ms/1e3)%60);
+ $("#appState").innerHTML=now<OPEN?"🟡 Başvurular <b>"+Math.ceil((OPEN-now)/864e5)+" gün</b> sonra açılıyor":now<CLOSE?"🟢 Başvurular açık · <b>"+Math.ceil((CLOSE-now)/864e5)+" gün</b> kaldı":"🔴 Başvurular kapandı";}
+tick();setInterval(tick,1000);
+(function(){const now=new Date();let a,b;
+ if(now<OPEN){a="Ön duyuru:";b="Takım başvuruları 4 Şubat 2027'de açılıyor. Şimdiden ön kayıt oluşturabilir, kategorileri inceleyebilirsiniz.";}
+ else if(now<CLOSE){a="Başvurular açık!";b="Son başvuru tarihi 15 Mart 2027. Takımlarınızı şimdi kaydedin.";}
+ else if(now<RACE){a="Başvurular kapandı.";b="Evrak kontrolü, asil/yedek liste ve kura sonuçlarını Başvuru Takip ekranından izleyin.";}
+ else{a="Yarışma tamamlandı.";b="Katılan tüm takımlara teşekkür ederiz. Sonuçlar yakında bu sayfada.";}
+ $("#annT").textContent=a;$("#annD").textContent=b;})();
+
+/* ---------- Süreç ---------- */
+const TL=[
+ ["Aralık 2026","🗂️","Hazırlık ve MEB izin başvurusu","Salon, kurul, bütçe ve teknik hazırlık; AYSE ön başvurusu.","2026-12-01","2027-01-01"],
+ ["Ocak 2027","📘","Teknik kılavuzlar ve ön duyuru","Kategori şartnameleri yayımlanır, okullara duyuru yapılır.","2027-01-01","2027-02-04"],
+ ["4 Şubat 2027","🚀","Takım başvuruları açılır","Okullar bu sayfadan çevrim içi başvuru yapar ve takip kodu alır.","2027-02-04","2027-03-16"],
+ ["15 Mart 2027","⏰","Son başvuru günü","Saat 23.59'a kadar gönderilen başvurular değerlendirilir.","2027-03-15","2027-03-16"],
+ ["Mart 2027","📋","Evrak kontrolü ve ön değerlendirme","Eksik evrak bildirimi; Serbest kategoride proje raporu değerlendirmesi.","2027-03-16","2027-03-24"],
+ ["Mart sonu*","📢","Asil / yedek liste ve kura","Kontenjan fazlası kura komisyonu tutanağıyla çözülür; sonuçlar takip ekranında.","2027-03-24","2027-04-03"],
+ ["3 Nisan · sabah","🔧","Teknik ve güvenlik kontrolü","Ölçü, ağırlık, enerji, güvenlik, kimlik ve kategori uygunluğu.","2027-04-03","2027-04-03T12:00"],
+ ["3 Nisan 2027","🏆","Yarışma ve ödül töreni","İnegöl Kapalı Spor Salonu ve Kongre Merkezi.","2027-04-03","2027-04-04"]];
+(function(){const now=new Date();const toD=s=>s.includes("T")?new Date(s+":00+03:00"):D(s);
+ $("#tl").innerHTML=TL.map(t=>{const a=toD(t[4]),b=toD(t[5]);const cls=now>=b?"done":now>=a?"now":"";
+  return `<div class="st ${cls}"><div class="d">${t[0]}</div><div class="dot">${cls==="done"?"✓":t[1]}</div><div class="c">${cls==="now"?'<span class="badge">● ŞU AN</span>':""}<h4>${t[2]}</h4><p>${t[3]}</p></div></div>`}).join("")+
+ `<p style="color:var(--mut);font-size:13px;margin:0">* Ara aşama tarihleri kesinleştiğinde duyurulacaktır.</p>`;})();
+
+/* ---------- Puanlama barları ---------- */
+$("#bars").innerHTML=[["Görev başarısı",40],["Süre / performans",20],["Teknik başarı",15],["Tasarım",10],["Yenilikçilik",10],["Güvenlik",5]].map(([k,v])=>`<div class="bar"><span>${k}</span><i style="width:${v*2.5}%"></i><b>${v}</b></div>`).join("");
+$("#tabs").onclick=e=>{const b=e.target.closest("button");if(!b)return;$$("#tabs button").forEach(x=>x.classList.toggle("on",x===b));$$(".tp").forEach((p,i)=>p.classList.toggle("on",i==b.dataset.t))};
+
+/* ---------- Veri katmanı: paylaşılan db, yoksa yerel demo ---------- */
+let DB=null,UID=null,ADMIN=false;const LS="iry27_basvurular";
+const local={all(){try{return JSON.parse(localStorage.getItem(LS)||"{}")}catch(e){return{}}},save(o){try{localStorage.setItem(LS,JSON.stringify(o))}catch(e){}}};
+const FB_CONFIG=window.FIREBASE_CONFIG;const ADMIN_EMAIL="leventsanli.ls@gmail.com";let AUTH=null,ADMIN_USER=null;
+async function initDB(){try{if(!window.firebase||!FB_CONFIG||!FB_CONFIG.apiKey||/BURAYA/.test(FB_CONFIG.apiKey))return;firebase.initializeApp(FB_CONFIG);DB=firebase.firestore();AUTH=firebase.auth();
+  AUTH.onAuthStateChanged(u=>{ADMIN_USER=u;ADMIN=!!(u&&u.email===ADMIN_EMAIL);if($("#admModal").classList.contains("on"))loadAdmin().catch(()=>{})});
+ }catch(e){console.error(e);DB=null}finally{modeNote();watchCount()}}
+function modeNote(){$("#modeNote").textContent=DB?"🔒 Başvurular organizasyonun güvenli sunucusuna kaydedilir.":"⚠️ Sunucuya bağlanılamadı; lütfen sayfayı yenileyin."}
+modeNote();
+async function saveApp(app){if(DB){await DB.doc("basvurular/"+app.kod).set(app)}else{throw new Error("no-db")}}
+async function findApp(kod){if(DB){const s=await DB.doc("basvurular/"+kod).get();return s.exists?s.data():null}return local.all()[kod]||null}
+
+/* ---------- Kontenjan sayaçları ---------- */
+let COUNT={kat:{},okul:0};
+function countFrom(apps){const c={kat:{},okul:apps.length};apps.forEach(a=>(a.takimlar||[]).forEach(t=>{const k=c.kat[t.kat]||(c.kat[t.kat]={asil:0,yedek:0});k[t.tur==="yedek"?"yedek":"asil"]++}));return c}
+function renderQuota(){let tApp=0,tLeft=0;
+ $("#qBody").innerHTML=CATS.map(c=>{const k=COUNT.kat?.[c.id]||{asil:0,yedek:0};const app=(k.asil||0)+(k.yedek||0);tApp+=app;
+  const la=Math.max(0,c.q[0]-(k.asil||0)),ly=Math.max(0,c.q[1]-(k.yedek||0));tLeft+=la;const pct=Math.min(100,(k.asil||0)/c.q[0]*100);
+  return `<tr style="--c:${c.c}"><td>${c.em} ${c.name}<div class="qbar"><i style="width:${pct}%"></i></div></td><td><b>${app}</b></td><td class="hm">${c.q[0]}</td><td class="${la?"left":"full"}">${la||"Doldu"}</td><td class="${ly?"":"full"}">${ly||"Doldu"}</td></tr>`}).join("");
+ $("#sApp").textContent=tApp;$("#sLeft").textContent=tLeft;$("#sSchool").textContent=COUNT.okul||0;}
+renderQuota();
+async function bumpCount(app){if(!DB)return;const inc=firebase.firestore.FieldValue.increment;const m={};
+ (app.takimlar||[]).forEach(t=>{const f=t.tur==="yedek"?"yedek":"asil";m[t.kat]=m[t.kat]||{};m[t.kat][f]=(m[t.kat][f]||0)+1});
+ const kat={};Object.entries(m).forEach(([k,v])=>{kat[k]={};Object.entries(v).forEach(([f,n])=>kat[k][f]=inc(n))});
+ await DB.doc("sayac/kontenjan").set({kat,okul:inc(1),guncel:new Date().toISOString()},{merge:true})}
+function watchCount(){if(!DB){COUNT=countFrom(Object.values(local.all()));renderQuota();return}
+ try{DB.doc("sayac/kontenjan").onSnapshot(s=>{if(s.exists){COUNT=s.data();renderQuota();if(COUNT.guncel)$("#qUpd").textContent="Güncelleme: "+new Date(COUNT.guncel).toLocaleString("tr-TR",{dateStyle:"short",timeStyle:"short"})}},()=>{})}catch(e){}}
+
+/* ---------- Başvuru formu ---------- */
+let step=0;const form=$("#f");
+function show(n){step=n;$$(".pane").forEach(p=>p.classList.toggle("on",+p.dataset.p===n));$$("#steps span").forEach((s,i)=>{s.classList.toggle("on",i===n);s.classList.toggle("ok",i<n)});
+ $("#prev").style.visibility=n===0?"hidden":"visible";$("#next").textContent=n===3?(new Date()<OPEN?"Ön Kaydı Gönder ✓":"Başvuruyu Gönder ✓"):"Devam →";$("#navB").style.display=n===4?"none":"flex";$("#fmsg").textContent="";if(n===2)ensureTeam();}
+const kademe=()=>form.kademe.value,inegol=()=>/in[eé]g[oö]l/i.test(form.ilce.value.trim().toLocaleLowerCase("tr"));
+function catOpts(sel){return `<option value="">Kategori seçin</option>`+CATS.filter(c=>fits(c,kademe())&&(!c.local||inegol())).map(c=>`<option value="${c.id}" ${c.id===sel?"selected":""}>${c.n}. ${c.name}</option>`).join("")}
+function teamHTML(i,t={}){return `<div class="team" data-i="${i}"><div class="team-h"><b>Takım ${i+1}</b><button type="button" class="rm">Kaldır</button></div>
+ <div class="grid3"><div><label>Kategori *</label><select data-k="kat" required>${catOpts(t.kat)}</select></div>
+ <div><label>Başvuru türü *</label><select data-k="tur" required><option value="asil">Asil</option><option value="yedek" ${t.tur==="yedek"?"selected":""}>Yedek</option></select></div>
+ <div><label>Robot / proje adı *</label><input data-k="robot" required value="${esc(t.robot)}"></div></div>
+ <div class="grid2" style="margin-top:12px"><div><label>1. öğrenci ad soyad · sınıf *</label><input data-k="o1" required placeholder="Ayşe Yılmaz · 7-B" value="${esc(t.o1)}"></div>
+ <div><label>2. öğrenci ad soyad · sınıf</label><input data-k="o2" placeholder="İsteğe bağlı" value="${esc(t.o2)}"></div></div>
+ <div style="margin-top:12px"><label>Teknik bilgiler (kart, motor, sensör, enerji)</label><input data-k="teknik" placeholder="Arduino Nano, 2× N20 motor, QTR-8 sensör, 2S LiPo" value="${esc(t.teknik)}"></div></div>`}
+function readTeams(){return $$("#teams .team").map(el=>{const o={};el.querySelectorAll("[data-k]").forEach(x=>o[x.dataset.k]=x.value.trim());return o})}
+function drawTeams(list){$("#teams").innerHTML=list.map((t,i)=>teamHTML(i,t)).join("");count()}
+function ensureTeam(){const l=readTeams();if(!l.length)drawTeams([{}]);else drawTeams(l)}
+const MAXA=3,MAXY=2,MAXT=40;
+function perCat(l){const m={};l.forEach(t=>{if(!t.kat)return;const k=m[t.kat]||(m[t.kat]={asil:0,yedek:0});k[t.tur==="yedek"?"yedek":"asil"]++});return m}
+function count(){const l=readTeams(),m=perCat(l);
+ $("#counter").innerHTML=(Object.keys(m).length?Object.entries(m).map(([id,k])=>{const c=CATS.find(x=>x.id===id);const bad=k.asil>MAXA||k.yedek>MAXY;
+  return `<span style="color:${bad?"var(--rd)":"var(--tx)"}">${c.em} ${c.name}: Asil <b style="color:${k.asil>MAXA?"var(--rd)":"var(--gr)"}">${k.asil}/${MAXA}</b> · Yedek <b style="color:${k.yedek>MAXY?"var(--rd)":"var(--cy)"}">${k.yedek}/${MAXY}</b></span>`}).join(""):'<span style="color:var(--mut)">Her kategoride en fazla 3 asil + 2 yedek takım</span>')+`<span>Toplam takım: ${l.length}</span>`+(inegol()?"":'<span style="color:var(--mut)">Serbest kategoriler yalnızca İnegöl okullarına açıktır</span>');
+ $("#addTeam").style.display=l.length>=MAXT?"none":"inline-flex"}
+$("#addTeam").onclick=()=>{const l=readTeams();const last=l[l.length-1]||{};const m=perCat(l)[last.kat]||{asil:0,yedek:0};
+ l.push(last.kat?{kat:last.kat,tur:m.asil<MAXA?"asil":"yedek"}:{tur:"asil"});drawTeams(l)};
+$("#teams").addEventListener("click",e=>{if(e.target.closest(".rm")){const i=+e.target.closest(".team").dataset.i;const l=readTeams();l.splice(i,1);drawTeams(l.length?l:[{}])}});
+$("#teams").addEventListener("change",count);
+function validate(){const pane=$(`.pane[data-p="${step}"]`);let ok=true;
+ pane.querySelectorAll("[required]").forEach(x=>{const bad=x.type==="checkbox"?!x.checked:!x.value.trim()||(x.type==="email"&&!/^\S+@\S+\.\S+$/.test(x.value));x.classList.toggle("err",bad&&x.type!=="checkbox");if(bad)ok=false});
+ if(!ok){$("#fmsg").textContent="Lütfen zorunlu (*) alanları eksiksiz doldurun"+(step===3?" ve tüm onay kutularını işaretleyin.":".");return false}
+ if(step===2){const l=readTeams(),a=l.filter(t=>t.tur!=="yedek").length;
+  const bad=Object.entries(perCat(l)).find(([,k])=>k.asil>MAXA||k.yedek>MAXY);
+  if(bad){const c=CATS.find(x=>x.id===bad[0]);$("#fmsg").textContent=`${c.name}: bir okul bir kategoride en fazla ${MAXA} asil ve ${MAXY} yedek takım ile başvurabilir.`;return false}
+  const robs=l.map(t=>t.kat+"|"+t.robot.toLocaleLowerCase("tr"));if(new Set(robs).size!==robs.length){$("#fmsg").textContent="Aynı kategoride iki takım aynı robot adını kullanamaz.";return false}
+  const names=l.flatMap(t=>[t.o1,t.o2]).filter(Boolean).map(s=>s.split("·")[0].trim().toLocaleLowerCase("tr"));if(new Set(names).size!==names.length){$("#fmsg").textContent="Bir öğrenci birden fazla takımda yer alamaz.";return false}}
+ return true}
+$("#prev").onclick=()=>show(Math.max(0,step-1));
+$("#next").onclick=async()=>{if(!validate())return;if(step<3){show(step+1);return}
+ const fd=Object.fromEntries(new FormData(form).entries());const AB="ABCDEFGHJKLMNPQRSTUVWXYZ23456789",rb=new Uint32Array(6);crypto.getRandomValues(rb);const kod="IRY27-"+[...rb].map(x=>AB[x%AB.length]).join("");const now=new Date().toISOString();
+ const app={kod,tarih:now,durum:"alindi",okul:fd.okul,kademe:fd.kademe,kurumKodu:fd.kurumKodu||"",il:fd.il,ilce:fd.ilce,yetkili:fd.yetkili,kurumTel:fd.kurumTel,danisman:fd.danisman,gorev:fd.gorev,danTel:fd.danTel,danMail:fd.danMail,gorsel:fd.gorsel,not:fd.not||"",onNot:"",
+  takimlar:readTeams().map((t,i)=>({...t,tid:kod+"-"+(i+1),karar:"beklemede"})),gecmis:[{t:now,d:"alindi"}]};
+ $("#next").disabled=true;$("#next").textContent="Gönderiliyor…";
+ try{await saveApp(app);try{await bumpCount(app)}catch(_){}$("#codeOut").textContent=kod;$("#tq").value=kod;showResult(app);show(4)}catch(e){$("#fmsg").textContent="Başvuru kaydedilemedi, lütfen tekrar deneyin."}finally{$("#next").disabled=false}};
+form.addEventListener("submit",e=>e.preventDefault());
+form.kademe.addEventListener("change",()=>{if($("#teams").children.length)drawTeams(readTeams().map(t=>({...t,kat:""})))});
+$("#copyCode").onclick=async e=>{try{await navigator.clipboard.writeText($("#codeOut").textContent);e.target.textContent="Kopyalandı ✓"}catch(_){e.target.textContent="Kodu elle not edin"}};
+show(0);
+
+/* ---------- Takip ---------- */
+const ST=[["alindi","Alındı","#27d3ff"],["evrak","Evrak Kontrolü","#27d3ff"],["eksik","Eksik Evrak","#ffc83d"],["degerlendirme","Ön Değerlendirme","#27d3ff"],["liste","Asil/Yedek Liste","#a04bff"],["kura","Kura","#a04bff"],["kesin","Kesin Kayıt","#3be38b"],["teknik","Teknik Kontrol","#3be38b"],["red","Kabul Edilmedi","#ff5a5a"]];
+const PROG=["alindi","evrak","degerlendirme","liste","kura","kesin","teknik"];
+const KR={beklemede:["Beklemede","var(--mut)"],asil:["Asil listede ✓","var(--gr)"],yedek:["Yedek listede","var(--go)"],kura:["Kurada","var(--pu)"],red:["Kabul edilmedi","var(--rd)"]};
+const stOf=k=>ST.find(s=>s[0]===k)||ST[0];
+function showResult(a){const s=stOf(a.durum);const idx=PROG.indexOf(a.durum==="eksik"?"evrak":a.durum);
+ $("#tres").innerHTML=`<div class="res-h"><div><small style="color:var(--mut)">${esc(a.kod)} · ${new Date(a.tarih).toLocaleDateString("tr-TR")}</small><h3>${esc(a.okul)}</h3><small style="color:var(--mut)">${esc(a.ilce)} / ${esc(a.il)} · Danışman: ${esc(a.danisman)}</small></div><span class="stat" style="background:${s[2]}22;color:${s[2]}">${s[1]}</span></div>
+ ${a.durum==="red"?"":`<div class="prog">${PROG.map((p,i)=>`<div class="${i<idx?"ok":i===idx?"cur":""}">${stOf(p)[1]}</div>`).join("")}</div>`}
+ ${a.onNot?`<div class="note" style="margin:0 0 14px">📌 <b>Organizasyon notu:</b> ${esc(a.onNot)}</div>`:""}
+ <div class="rows">${(a.takimlar||[]).map(t=>{const c=CATS.find(x=>x.id===t.kat)||{name:t.kat,em:"🤖"};const k=KR[t.karar]||KR.beklemede;const extra=t.karar==="asil"&&t.kuraAsil?" (kura ile)":t.karar==="yedek"&&t.yedekSira?` · ${t.yedekSira}. sıra`:"";
+  return `<div class="row"><div>${c.em} <b>${esc(c.name)}</b> <small>· ${esc(t.robot)} · ${t.tur==="yedek"?"Yedek başvuru":"Asil başvuru"}</small><br><small>${esc([t.o1,t.o2].filter(Boolean).join(", "))}</small></div><b style="color:${k[1]};font-size:13.5px">${k[0]}${extra}</b></div>`}).join("")}</div>
+ ${(a.gecmis||[]).length?`<div class="hist"><b style="color:var(--tx)">Geçmiş</b>${a.gecmis.slice().reverse().map(h=>`<div>${new Date(h.t).toLocaleString("tr-TR",{dateStyle:"short",timeStyle:"short"})} — ${stOf(h.d)[1]}</div>`).join("")}</div>`:""}`}
+$("#tqBtn").onclick=async()=>{const k=$("#tq").value.trim().toUpperCase();if(!k)return;$("#tres").innerHTML='<div class="empty">Sorgulanıyor…</div>';
+ try{const a=await findApp(k);if(a)showResult(a);else $("#tres").innerHTML=`<div class="empty">❌ <b>${esc(k)}</b> koduyla bir başvuru bulunamadı.<br><small>Kodu kontrol edin veya ${esc(MAIL)} adresine yazın.</small></div>`}catch(e){$("#tres").innerHTML='<div class="empty">Şu an sorgulama yapılamadı, lütfen tekrar deneyin.</div>'}};
+$("#tq").addEventListener("keydown",e=>{if(e.key==="Enter")$("#tqBtn").click()});
+
+/* ---------- Kura motoru ---------- */
+const LSK="iry27_kura";let KURA={};
+const rnd=n=>{const a=new Uint32Array(1);crypto.getRandomValues(a);return a[0]%n};
+const shuffle=l=>{l=l.slice();for(let i=l.length-1;i>0;i--){const j=rnd(i+1);[l[i],l[j]]=[l[j],l[i]]}return l};
+/* Okul eşitliği: her turda her okuldan bir takım, okul sırası her turda yeniden karıştırılır */
+function fairOrder(list){const by={};list.forEach(t=>(by[t.rid]=by[t.rid]||[]).push(t));Object.keys(by).forEach(k=>by[k]=shuffle(by[k]));
+ const out=[];let round=0,left=true;while(left){left=false;for(const k of shuffle(Object.keys(by))){if(by[k][round]){out.push(by[k][round]);left=true}}round++}return out}
+function poolFor(cat,rows){const out=[];rows.filter(r=>r.durum!=="red").forEach(r=>(r.takimlar||[]).forEach((t,i)=>{if(t.kat===cat.id&&t.karar!=="red")out.push({rid:r.id,i,okul:r.okul,ilce:r.ilce,il:r.il,robot:t.robot,tur:t.tur==="yedek"?"yedek":"asil"})}));return out}
+function runKura(cat,rows){const pool=poolFor(cat,rows),A=pool.filter(t=>t.tur==="asil"),Y=pool.filter(t=>t.tur==="yedek"),Q=cat.q[0];
+ let asil=[],yedek=[],kuraAsil=[],tip;
+ if(A.length>Q){tip="fazla";const o=fairOrder(A);asil=o.slice(0,Q);yedek=[...o.slice(Q),...fairOrder(Y)]}
+ else{tip="bos";asil=A.slice();const o=fairOrder(Y);kuraAsil=o.slice(0,Q-A.length);yedek=o.slice(Q-A.length)}
+ return {kat:cat.id,tarih:new Date().toISOString(),tip,kontenjan:Q,yedekKontenjan:cat.q[1],asilBasvuru:A.length,yedekBasvuru:Y.length,bos:Math.max(0,Q-A.length),
+  asil:asil.map(t=>({rid:t.rid,i:t.i,okul:t.okul,ilce:t.ilce,robot:t.robot})),kuraAsil:kuraAsil.map((t,n)=>({rid:t.rid,i:t.i,okul:t.okul,ilce:t.ilce,robot:t.robot,sira:n+1})),
+  yedek:yedek.map((t,n)=>({rid:t.rid,i:t.i,okul:t.okul,ilce:t.ilce,robot:t.robot,sira:n+1,kontenjanDisi:n>=cat.q[1]}))}}
+function tutanak(k){const c=CATS.find(x=>x.id===k.kat);const L=[];
+ L.push("İNEGÖL ULUSAL ROBOT YARIŞMASI 2027 — KURA TUTANAĞI","Kategori: "+c.name+" ("+LV[c.lv][0]+")","Tarih/saat: "+new Date(k.tarih).toLocaleString("tr-TR"),
+ "Asil kontenjan: "+k.kontenjan+" · Yedek kontenjan: "+k.yedekKontenjan,"Asil başvuru: "+k.asilBasvuru+" · Yedek başvuru: "+k.yedekBasvuru,
+ k.tip==="fazla"?"Durum: Asil başvuru kontenjanı aştı; asil liste kura ile belirlendi.":"Durum: "+k.bos+" boş asil yer yedek başvurular arasından kura ile dolduruldu.",
+ "Yöntem: Okul eşitliği — her turda her okuldan bir takım, okul sırası her turda rastgele.","");
+ if(k.tip==="fazla"){L.push("KURA İLE ASİL LİSTEYE GİRENLER:");k.asil.forEach((t,n)=>L.push(`${n+1}. ${t.okul} (${t.ilce}) — ${t.robot}`))}
+ else{L.push("DOĞRUDAN ASİL ("+k.asil.length+" takım): kontenjan dolmadığı için tüm asil başvurular kabul edildi.","","KURA İLE ASİLE ALINAN YEDEKLER:");if(!k.kuraAsil.length)L.push("—");k.kuraAsil.forEach(t=>L.push(`${t.sira}. ${t.okul} (${t.ilce}) — ${t.robot}`))}
+ L.push("","YEDEK SIRALAMASI (asilden çekilme olursa bu sırayla çağrılır):");if(!k.yedek.length)L.push("—");k.yedek.forEach(t=>L.push(`${t.sira}. ${t.okul} (${t.ilce}) — ${t.robot}${t.kontenjanDisi?" [yedek kontenjan dışı]":""}`));
+ L.push("","Kura Komisyonu: ______________________  ______________________  ______________________","Yönetici: Levent Şanlı");return L.join("\n")}
+async function loadKura(){if(DB){try{const q=await DB.collection("kura").get();KURA={};q.docs.forEach(d=>KURA[d.id]=d.data())}catch(e){}}else{try{KURA=JSON.parse(localStorage.getItem(LSK)||"{}")}catch(e){KURA={}}}renderKuraPublic()}
+function renderKuraPublic(){$("#kgrid").innerHTML=CATS.map(c=>{const k=KURA[c.id];
+ return `<button class="kc" style="--c:${c.c}" data-k="${c.id}"><h4>${c.em} ${c.name}</h4><small>${LV[c.lv][0]} · Asil ${c.q[0]} · Yedek ${c.q[1]}</small>
+ <div class="ks" style="color:${k?"var(--gr)":"var(--mut)"}">${k?"✓ Kura çekildi · "+new Date(k.tarih).toLocaleDateString("tr-TR")+(k.tip==="bos"?` · ${k.kuraAsil.length} takım asile alındı`:" · asil liste kurayla"):"⏳ Henüz çekilmedi"}</div></button>`}).join("")}
+$("#kgrid").onclick=e=>{const b=e.target.closest(".kc");if(!b)return;const k=KURA[b.dataset.k];const c=CATS.find(x=>x.id===b.dataset.k);
+ $("#kuraBody").innerHTML=k?`<h3>${c.em} ${c.name} · Kura Tutanağı</h3><div class="tut" style="margin-top:12px">${esc(tutanak(k))}</div>`:`<h3>${c.em} ${c.name}</h3><p style="color:var(--mut)">Bu kategorinin kurası henüz çekilmedi. Kura tarihi ilan edildiğinde sonuçlar burada yayımlanacaktır.</p>`;
+ $("#kuraModal").classList.add("on")};
+renderKuraPublic();
+async function applyKura(k,rows){const upd={};const put=(t,o)=>{const r=rows.find(x=>x.id===t.rid);if(!r)return;const tk=upd[r.id]||(upd[r.id]=r.takimlar.map(x=>({...x})));Object.assign(tk[t.i],o)};
+ k.asil.forEach(t=>put(t,{karar:"asil",kuraAsil:false,yedekSira:null}));k.kuraAsil.forEach(t=>put(t,{karar:"asil",kuraAsil:true,yedekSira:null}));k.yedek.forEach(t=>put(t,{karar:"yedek",kuraAsil:false,yedekSira:t.sira}));
+ const now=new Date().toISOString();
+ for(const [id,takimlar] of Object.entries(upd)){const r=rows.find(x=>x.id===id);const gecmis=["alindi","evrak","degerlendirme","liste"].includes(r.durum)?[...(r.gecmis||[]),{t:now,d:"kura"}]:r.gecmis||[];const durum=gecmis.length!==(r.gecmis||[]).length?"kura":r.durum;
+  if(DB)await DB.doc("basvurular/"+id).update({takimlar,gecmis,durum});else{const o=local.all();o[id]={...o[id],takimlar,gecmis,durum};local.save(o)}Object.assign(r,{takimlar,gecmis,durum})}
+ if(DB)await DB.doc("kura/"+k.kat).set(k);else{KURA[k.kat]=k;try{localStorage.setItem(LSK,JSON.stringify(KURA))}catch(e){}}
+ KURA[k.kat]=k;renderKuraPublic()}
+function kuraAdminHTML(rows){return `<p style="color:var(--mut);margin:0 0 12px">Kura yalnızca <b>Kabul Edilmedi</b> olmayan başvurular arasında yapılır. Önce evrak kontrolünü tamamlayın. Çekilen kura takımların takip ekranına ve Kura Sonuçları bölümüne anında yansır.</p>
+ <div style="overflow:auto"><table><tr><th>Kategori</th><th>Asil kont.</th><th>Asil başv.</th><th>Yedek başv.</th><th>Durum</th><th></th></tr>${CATS.map(c=>{const p=poolFor(c,rows),a=p.filter(t=>t.tur==="asil").length,y=p.length-a,k=KURA[c.id];
+  const st=a>c.q[0]?`<span style="color:var(--pu)">Asil fazlası: ${a-c.q[0]}</span>`:a<c.q[0]?`<span style="color:var(--go)">${c.q[0]-a} boş yer · ${Math.min(y,c.q[0]-a)} yedek asile alınabilir</span>`:`<span style="color:var(--gr)">Tam dolu</span>`;
+  return `<tr><td>${c.em} ${c.name}</td><td>${c.q[0]}</td><td>${a}</td><td>${y}</td><td>${st}${k?`<br><small style="color:var(--gr)">✓ Çekildi ${new Date(k.tarih).toLocaleString("tr-TR",{dateStyle:"short",timeStyle:"short"})}</small>`:""}</td>
+  <td>${p.length?`<button class="btn ${k?"btn-g":"btn-p"}" style="padding:7px 14px;font-size:13px" data-kura="${c.id}">${k?"Tekrar çek":"🎲 Kurayı çek"}</button>`:'<small style="color:var(--mut)">Başvuru yok</small>'}</td></tr>`}).join("")}</table></div><div id="kuraOut" style="margin-top:16px"></div>`}
+
+/* ---------- Yönetici paneli ---------- */
+async function loadAdmin(){let rows=[];
+ if(DB&&ADMIN){const q=await DB.collection("basvurular").get();rows=q.docs.map(d=>({id:d.id,...d.data()}))}else if(!DB){rows=Object.values(local.all()).map(a=>({id:a.kod,...a}))}
+ else{$("#admBody").innerHTML=ADMIN_USER?`<div class="empty">${esc(ADMIN_USER.email)} hesabı yönetici değil.<br><br><button class="btn btn-g" id="gOut">Çıkış yap</button></div>`:'<div class="empty">Yönetici paneline yalnızca Levent Şanlı\'nın Google hesabıyla girilebilir.<br><br><button class="btn btn-p" id="gIn">Google ile giriş yap</button></div>';
+  $("#admBody").onclick=async e=>{if(e.target.id==="gIn"){try{await AUTH.signInWithPopup(new firebase.auth.GoogleAuthProvider())}catch(err){$("#admBody").insertAdjacentHTML("beforeend",'<p class="msg">Giriş yapılamadı: '+esc(err.code||err.message)+'</p>')}}if(e.target.id==="gOut")AUTH.signOut()};return}
+ if(!rows.length){$("#admBody").innerHTML='<div class="empty">Henüz başvuru yok.</div>';return}
+ rows.sort((a,b)=>a.tarih<b.tarih?1:-1);await loadKura();
+ const tabs=`<div class="tabs" style="margin-bottom:14px"><button class="${ADMTAB==="b"?"on":""}" data-tab="b">📋 Başvurular</button><button class="${ADMTAB==="k"?"on":""}" data-tab="k">🎲 Kura</button>${AUTH?'<button data-out style="margin-left:auto">Çıkış</button>':""}</div>`;
+ if(ADMTAB==="k"){$("#admBody").innerHTML=tabs+kuraAdminHTML(rows);bindAdmin(rows);return}
+ const tot={};rows.forEach(r=>(r.takimlar||[]).forEach(t=>{tot[t.kat]=(tot[t.kat]||0)+1}));
+ $("#admBody").innerHTML=tabs+`<button class="btn btn-g" id="recount" style="margin-bottom:12px">🔄 Kontenjan sayaçlarını başvurulardan yeniden hesapla</button><div class="counter">${CATS.map(c=>`<span>${c.em} ${c.name}: <b>${tot[c.id]||0}</b>/${c.q[0]}</span>`).join("")}</div><div style="overflow:auto"><table><tr><th>Kod / Okul</th><th>Takımlar ve karar</th><th>Durum</th><th>Not</th><th></th></tr>${rows.map(r=>`<tr data-id="${esc(r.id)}"><td><b>${esc(r.kod)}</b><br>${esc(r.okul)}<br><small style="color:var(--mut)">${esc(r.ilce)}/${esc(r.il)} · ${esc(r.danisman)} · ${esc(r.danTel)}</small></td>
+ <td>${(r.takimlar||[]).map((t,i)=>{const c=CATS.find(x=>x.id===t.kat)||{name:t.kat};return `<div style="margin-bottom:6px">${esc(c.name)} <small>(${t.tur})</small><br>${t.yedekSira?`<small style="color:var(--go)"> · yedek ${t.yedekSira}. sıra</small>`:""}${t.kuraAsil?'<small style="color:var(--gr)"> · kura ile asil</small>':""}<select data-t="${i}">${Object.entries(KR).map(([k,v])=>`<option value="${k}" ${t.karar===k?"selected":""}>${v[0]}</option>`).join("")}</select></div>`}).join("")}</td>
+ <td><select data-s>${ST.map(s=>`<option value="${s[0]}" ${r.durum===s[0]?"selected":""}>${s[1]}</option>`).join("")}</select></td><td><input data-n value="${esc(r.onNot)}" placeholder="Takıma not"></td><td><button class="btn btn-p" style="padding:7px 14px;font-size:13px" data-save>Kaydet</button></td></tr>`).join("")}</table></div>`;
+ bindAdmin(rows)}
+let ADMTAB="b",PENDING=null;
+function bindAdmin(rows){
+ $("#admBody").onclick=async e=>{if(e.target.closest("[data-out]")){AUTH.signOut();return}const tb=e.target.closest("[data-tab]");if(tb){ADMTAB=tb.dataset.tab;loadAdmin();return}
+  const kb=e.target.closest("[data-kura]");if(kb){const c=CATS.find(x=>x.id===kb.dataset.kura);PENDING=runKura(c,rows);
+   $("#kuraOut").innerHTML=`<h4 style="color:var(--cy)">Önizleme — henüz kaydedilmedi</h4><div class="tut" style="margin:8px 0">${esc(tutanak(PENDING))}</div>${KURA[c.id]?'<p style="color:var(--go);font-size:13.5px">⚠️ Bu kategoride daha önce kura çekildi. Onaylarsanız önceki sonuç ve sıralar geçersiz olur.</p>':""}
+   <div style="display:flex;gap:8px;flex-wrap:wrap"><button class="btn btn-p" data-kok>✓ Onayla ve yayımla</button><button class="btn btn-g" data-kura="${c.id}">↻ Yeniden karıştır</button><button class="btn btn-g" data-kcopy>Tutanağı kopyala</button></div>`;return}
+  if(e.target.closest("[data-kcopy]")){try{await navigator.clipboard.writeText(tutanak(PENDING));e.target.textContent="Kopyalandı ✓"}catch(_){e.target.textContent="Kopyalanamadı"}return}
+  if(e.target.closest("[data-kok]")&&PENDING){e.target.textContent="Kaydediliyor…";try{await applyKura(PENDING,rows);PENDING=null;loadAdmin()}catch(_){e.target.textContent="Hata — tekrar deneyin"}return}
+  if(e.target.id==="recount"){const c=countFrom(rows);c.guncel=new Date().toISOString();try{if(DB)await DB.doc("sayac/kontenjan").set(c);COUNT=c;renderQuota();e.target.textContent="✓ Sayaçlar güncellendi"}catch(_){e.target.textContent="Hata"}return}
+  const b=e.target.closest("[data-save]");if(!b)return;const tr=b.closest("tr"),id=tr.dataset.id,r=rows.find(x=>x.id===id);
+  const durum=tr.querySelector("[data-s]").value,takimlar=r.takimlar.map((t,i)=>({...t,karar:tr.querySelector(`[data-t="${i}"]`).value})),onNot=tr.querySelector("[data-n]").value.trim();
+  const gecmis=durum!==r.durum?[...(r.gecmis||[]),{t:new Date().toISOString(),d:durum}]:r.gecmis||[];
+  b.textContent="…";try{if(DB)await DB.doc("basvurular/"+id).update({durum,takimlar,onNot,gecmis});else{const o=local.all();o[id]={...o[id],durum,takimlar,onNot,gecmis};local.save(o)}Object.assign(r,{durum,takimlar,onNot,gecmis});b.textContent="✓"}catch(_){b.textContent="Hata"}}}
+$("#adminLink").onclick=e=>{e.preventDefault();$("#admModal").classList.add("on");$("#admBody").innerHTML='<div class="empty">Yükleniyor…</div>';loadAdmin().catch(()=>{$("#admBody").innerHTML='<div class="empty">Başvurular yüklenemedi.</div>'})};
+initDB().then(loadKura);
+</script>
+</body>
+</html>

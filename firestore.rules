@@ -1,0 +1,42 @@
+rules_version = '2';
+// İnegöl Ulusal Robot Yarışması 2027 — Firestore güvenlik kuralları
+service cloud.firestore {
+  match /databases/{database}/documents {
+
+    function isAdmin() {
+      return request.auth != null
+        && request.auth.token.email == 'leventsanli.ls@gmail.com'
+        && request.auth.token.email_verified == true;
+    }
+
+    // Başvurular: herkes yeni başvuru oluşturabilir, takip kodunu bilen kendi başvurusunu okuyabilir.
+    // Listeleme, güncelleme ve silme yalnızca yönetici.
+    match /basvurular/{kod} {
+      allow get: if true;
+      allow list: if isAdmin();
+      allow create: if kod.matches('IRY27-[A-Z0-9]{6}')
+        && request.resource.data.kod == kod
+        && request.resource.data.durum == 'alindi'
+        && request.resource.data.takimlar is list
+        && request.resource.data.takimlar.size() > 0
+        && request.resource.data.takimlar.size() <= 40
+        && request.resource.data.okul is string
+        && request.resource.data.okul.size() < 200;
+      allow update, delete: if isAdmin();
+    }
+
+    // Kontenjan sayacı: herkes okur; her başvuruda okul sayısı tam 1 artmalıdır.
+    match /sayac/{id} {
+      allow read: if true;
+      allow create: if isAdmin() || request.resource.data.okul == 1;
+      allow update: if isAdmin() || request.resource.data.okul == resource.data.okul + 1;
+      allow delete: if isAdmin();
+    }
+
+    // Kura tutanakları: herkes okur, yalnızca yönetici yazar.
+    match /kura/{kat} {
+      allow read: if true;
+      allow write: if isAdmin();
+    }
+  }
+}
