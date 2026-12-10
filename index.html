@@ -559,7 +559,7 @@ $("#next").onclick=async()=>{if(!validate())return;if(step<3){show(step+1);retur
  const app={kod,tarih:now,durum:"alindi",okul:fd.okul,kademe:fd.kademe,kurumKodu:fd.kurumKodu||"",il:fd.il,ilce:fd.ilce,yetkili:fd.yetkili,kurumTel:fd.kurumTel,danisman:fd.danisman,gorev:fd.gorev,danTel:fd.danTel,danMail:fd.danMail,gorsel:fd.gorsel,not:fd.not||"",onNot:"",
   takimlar:readTeams().map((t,i)=>({...t,tid:kod+"-"+(i+1),karar:"beklemede"})),gecmis:[{t:now,d:"alindi"}]};
  $("#next").disabled=true;$("#next").textContent="Gönderiliyor…";
- try{await saveApp(app);try{await bumpCount(app)}catch(_){}$("#codeOut").textContent=kod;$("#tq").value=kod;showResult(app);show(4)}catch(e){$("#fmsg").textContent="Başvuru kaydedilemedi, lütfen tekrar deneyin."}finally{$("#next").disabled=false}};
+ try{await saveApp(app);try{await bumpCount(app)}catch(_){}$("#codeOut").textContent=kod;$("#tq").value=kod;showResult(app);show(4)}catch(e){$("#fmsg").textContent=(e&&e.message==="no-db")?"Başvuru sistemi henüz etkin değil. Lütfen daha sonra tekrar deneyin.":"Başvuru kaydedilemedi, lütfen tekrar deneyin."}finally{$("#next").disabled=false}};
 form.addEventListener("submit",e=>e.preventDefault());
 form.kademe.addEventListener("change",()=>{if($("#teams").children.length)drawTeams(readTeams().map(t=>({...t,kat:""})))});
 $("#copyCode").onclick=async e=>{try{await navigator.clipboard.writeText($("#codeOut").textContent);e.target.textContent="Kopyalandı ✓"}catch(_){e.target.textContent="Kodu elle not edin"}};
