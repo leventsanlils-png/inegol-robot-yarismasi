@@ -197,6 +197,7 @@ input,select,textarea{width:100%;background:#071030;border:1.5px solid var(--lin
         <div><label>Kurum kodu</label><input name="kurumKodu" inputmode="numeric" placeholder="MEB kurum kodu"></div>
         <div><label>İl *</label><input name="il" required placeholder="Bursa"></div>
         <div><label>İlçe *</label><input name="ilce" required placeholder="İnegöl"></div>
+        <div class="inegol-uyari" style="grid-column:1/-1">⚠️ <b>Serbest Proje (Ortaokul)</b> ve <b>Serbest Proje (Lise)</b> kategorilerine <b>yalnızca İnegöl ilçesindeki okullar</b> başvurabilir. Bursa'nın diğer ilçelerinden ve diğer illerden okullar bu iki kategoriye kayıt yapamaz; diğer 7 kategoriye başvurabilir.</b></div>
         <div><label>Kurum yetkilisi (müdür) *</label><input name="yetkili" required></div>
         <div><label>Kurum telefonu *</label><input name="kurumTel" type="tel" required placeholder="0224 ..."></div>
       </div>
@@ -215,7 +216,7 @@ input,select,textarea{width:100%;background:#071030;border:1.5px solid var(--lin
     <div class="pane" data-p="2">
       <h3>Takımlar ve kategoriler</h3><p class="sub">Her takım için kategori, başvuru türü, robot ve öğrenci bilgilerini girin. Bir öğrenci yalnızca bir takımda yer alabilir.</p>
       <div class="counter" id="counter"></div>
-      <div id="teams"></div>
+      <div id="serbestUyari"></div><div id="teams"></div>
       <button type="button" class="btn btn-g" id="addTeam">＋ Takım ekle</button>
     </div>
 
@@ -384,6 +385,7 @@ footer{padding:30px 0;color:var(--mut);font-size:13.5px;border-top:1px solid var
 .spec{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;margin-top:14px}.spec div{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:10px 12px}.spec small{color:var(--mut);font-size:12px;display:block}.spec b{font-size:14.5px}
 .cimg{width:calc(100% + 2px);aspect-ratio:16/9;object-fit:cover;border-radius:14px;display:block;margin:-6px -1px 12px;border:1px solid var(--line)}
 .saha{margin:16px 0 4px}.saha button{all:unset;cursor:zoom-in;display:block;width:100%}.saha img{width:100%;border-radius:14px;display:block;border:1px solid var(--line)}.saha figcaption{color:var(--mut);font-size:12.5px;margin-top:6px;text-align:center}
+.inegol-uyari,#serbestUyari{background:#ffc83d14;border:1px solid #ffc83d55;color:#ffe08a;border-radius:12px;padding:10px 14px;font-size:13.5px;line-height:1.5}#serbestUyari{margin:0 0 14px}#serbestUyari.bad{background:#ff5a5a18;border-color:#ff5a5a88;color:#ffb3b3}
 .imgm{z-index:120}.imgm .mbox{max-width:1100px;padding:10px}.imgm img{width:100%;border-radius:14px;display:block}
 .adm table{width:100%;border-collapse:collapse;font-size:13.5px}.adm td,.adm th{padding:8px;border-bottom:1px solid var(--line);text-align:left;vertical-align:top}.adm select,.adm input{padding:6px 8px;font-size:13px}
 @media(max-width:600px){.spec{grid-template-columns:1fr 1fr}}
@@ -529,8 +531,13 @@ function watchCount(){if(!DB){COUNT=countFrom(Object.values(local.all()));render
 let step=0;const form=$("#f");
 function show(n){step=n;$$(".pane").forEach(p=>p.classList.toggle("on",+p.dataset.p===n));$$("#steps span").forEach((s,i)=>{s.classList.toggle("on",i===n);s.classList.toggle("ok",i<n)});
  $("#prev").style.visibility=n===0?"hidden":"visible";$("#next").textContent=n===3?(new Date()<OPEN?"Ön Kaydı Gönder ✓":"Başvuruyu Gönder ✓"):"Devam →";$("#navB").style.display=n===4?"none":"flex";$("#fmsg").textContent="";if(n===2)ensureTeam();}
-const kademe=()=>form.kademe.value,inegol=()=>/in[eé]g[oö]l/i.test(form.ilce.value.trim().toLocaleLowerCase("tr"));
-function catOpts(sel){return `<option value="">Kategori seçin</option>`+CATS.filter(c=>fits(c,kademe())&&(!c.local||inegol())).map(c=>`<option value="${c.id}" ${c.id===sel?"selected":""}>${c.n}. ${c.name}</option>`).join("")}
+const trn=v=>String(v||"").toLocaleLowerCase("tr").replace(/ı/g,"i").normalize("NFD").replace(/[\u0300-\u036f]/g,"").trim();
+const isInegol=(il,ilce)=>trn(ilce).includes("inegol")&&trn(il).includes("bursa");
+const kademe=()=>form.kademe.value,inegol=()=>isInegol(form.il.value,form.ilce.value);
+function serbestHata(l){if(inegol())return "";const b=l.find(t=>(CATS.find(c=>c.id===t.kat)||{}).local);return b?"Serbest Proje kategorilerine yalnızca İnegöl (Bursa) ilçesindeki okullar başvurabilir. İl/ilçe bilginize göre bu kategoriye kayıt yapılamaz; lütfen ilgili takımı kaldırın veya başka bir kategori seçin.":""}
+function serbestUyari(){const el=$("#serbestUyari");if(!el)return;const l=readTeams();const h=serbestHata(l);el.innerHTML=h?"⛔ "+h:(inegol()?"✅ İnegöl okulu olduğunuz için Serbest Proje kategorileri de seçilebilir.":"ℹ️ Serbest Proje (Ortaokul) ve Serbest Proje (Lise) kategorilerine yalnızca İnegöl'deki okullar başvurabilir. Okulunuz İnegöl dışında olduğu için bu iki kategori seçilemez.");el.classList.toggle("bad",!!h);
+ $$("#teams .team").forEach(t=>{const k=t.querySelector('[data-k="kat"]');const c=CATS.find(x=>x.id===k.value);k.classList.toggle("err",!!(c&&c.local&&!inegol()))})}
+function catOpts(sel){return `<option value="">Kategori seçin</option>`+CATS.filter(c=>fits(c,kademe())).map(c=>{const kapali=c.local&&!inegol();return `<option value="${c.id}" ${c.id===sel?"selected":""} ${kapali&&c.id!==sel?"disabled":""}>${c.n}. ${c.name}${kapali?" — yalnızca İnegöl okulları":""}</option>`}).join("")}
 function teamHTML(i,t={}){return `<div class="team" data-i="${i}"><div class="team-h"><b>Takım ${i+1}</b><button type="button" class="rm">Kaldır</button></div>
  <div class="grid3"><div><label>Kategori *</label><select data-k="kat" required>${catOpts(t.kat)}</select></div>
  <div><label>Başvuru türü *</label><select data-k="tur" required><option value="asil">Asil</option><option value="yedek" ${t.tur==="yedek"?"selected":""}>Yedek</option></select></div>
@@ -545,23 +552,25 @@ const MAXA=3,MAXY=2,MAXT=40;
 function perCat(l){const m={};l.forEach(t=>{if(!t.kat)return;const k=m[t.kat]||(m[t.kat]={asil:0,yedek:0});k[t.tur==="yedek"?"yedek":"asil"]++});return m}
 function count(){const l=readTeams(),m=perCat(l);
  $("#counter").innerHTML=(Object.keys(m).length?Object.entries(m).map(([id,k])=>{const c=CATS.find(x=>x.id===id);const bad=k.asil>MAXA||k.yedek>MAXY;
-  return `<span style="color:${bad?"var(--rd)":"var(--tx)"}">${c.em} ${c.name}: Asil <b style="color:${k.asil>MAXA?"var(--rd)":"var(--gr)"}">${k.asil}/${MAXA}</b> · Yedek <b style="color:${k.yedek>MAXY?"var(--rd)":"var(--cy)"}">${k.yedek}/${MAXY}</b></span>`}).join(""):'<span style="color:var(--mut)">Her kategoride en fazla 3 asil + 2 yedek takım</span>')+`<span>Toplam takım: ${l.length}</span>`+(inegol()?"":'<span style="color:var(--mut)">Serbest kategoriler yalnızca İnegöl okullarına açıktır</span>');
+  return `<span style="color:${bad?"var(--rd)":"var(--tx)"}">${c.em} ${c.name}: Asil <b style="color:${k.asil>MAXA?"var(--rd)":"var(--gr)"}">${k.asil}/${MAXA}</b> · Yedek <b style="color:${k.yedek>MAXY?"var(--rd)":"var(--cy)"}">${k.yedek}/${MAXY}</b></span>`}).join(""):'<span style="color:var(--mut)">Her kategoride en fazla 3 asil + 2 yedek takım</span>')+`<span>Toplam takım: ${l.length}</span>`+"";serbestUyari();
  $("#addTeam").style.display=l.length>=MAXT?"none":"inline-flex"}
 $("#addTeam").onclick=()=>{const l=readTeams();const last=l[l.length-1]||{};const m=perCat(l)[last.kat]||{asil:0,yedek:0};
  l.push(last.kat?{kat:last.kat,tur:m.asil<MAXA?"asil":"yedek"}:{tur:"asil"});drawTeams(l)};
 $("#teams").addEventListener("click",e=>{if(e.target.closest(".rm")){const i=+e.target.closest(".team").dataset.i;const l=readTeams();l.splice(i,1);drawTeams(l.length?l:[{}])}});
 $("#teams").addEventListener("change",count);
+["il","ilce"].forEach(n=>form[n].addEventListener("change",()=>{if($$("#teams .team").length)drawTeams(readTeams())}));
 function validate(){const pane=$(`.pane[data-p="${step}"]`);let ok=true;
  pane.querySelectorAll("[required]").forEach(x=>{const bad=x.type==="checkbox"?!x.checked:!x.value.trim()||(x.type==="email"&&!/^\S+@\S+\.\S+$/.test(x.value));x.classList.toggle("err",bad&&x.type!=="checkbox");if(bad)ok=false});
  if(!ok){$("#fmsg").textContent="Lütfen zorunlu (*) alanları eksiksiz doldurun"+(step===3?" ve tüm onay kutularını işaretleyin.":".");return false}
  if(step===2){const l=readTeams(),a=l.filter(t=>t.tur!=="yedek").length;
   const bad=Object.entries(perCat(l)).find(([,k])=>k.asil>MAXA||k.yedek>MAXY);
   if(bad){const c=CATS.find(x=>x.id===bad[0]);$("#fmsg").textContent=`${c.name}: bir okul bir kategoride en fazla ${MAXA} asil ve ${MAXY} yedek takım ile başvurabilir.`;return false}
+  const sh=serbestHata(l);if(sh){$("#fmsg").textContent=sh;serbestUyari();return false}
   const robs=l.map(t=>t.kat+"|"+t.robot.toLocaleLowerCase("tr"));if(new Set(robs).size!==robs.length){$("#fmsg").textContent="Aynı kategoride iki takım aynı robot adını kullanamaz.";return false}
   const names=l.flatMap(t=>[t.o1,t.o2]).filter(Boolean).map(s=>s.split("·")[0].trim().toLocaleLowerCase("tr"));if(new Set(names).size!==names.length){$("#fmsg").textContent="Bir öğrenci birden fazla takımda yer alamaz.";return false}}
  return true}
 $("#prev").onclick=()=>show(Math.max(0,step-1));
-$("#next").onclick=async()=>{if(!validate())return;if(step<3){show(step+1);return}
+$("#next").onclick=async()=>{if(!validate())return;if(step===3){const sh=serbestHata(readTeams());if(sh){show(2);$("#fmsg").textContent=sh;return}}if(step<3){show(step+1);return}
  const fd=Object.fromEntries(new FormData(form).entries());const AB="ABCDEFGHJKLMNPQRSTUVWXYZ23456789",rb=new Uint32Array(6);crypto.getRandomValues(rb);const kod="IRY27-"+[...rb].map(x=>AB[x%AB.length]).join("");const now=new Date().toISOString();
  const app={kod,tarih:now,durum:"alindi",okul:fd.okul,kademe:fd.kademe,kurumKodu:fd.kurumKodu||"",il:fd.il,ilce:fd.ilce,yetkili:fd.yetkili,kurumTel:fd.kurumTel,danisman:fd.danisman,gorev:fd.gorev,danTel:fd.danTel,danMail:fd.danMail,gorsel:fd.gorsel,not:fd.not||"",onNot:"",
   takimlar:readTeams().map((t,i)=>({...t,tid:kod+"-"+(i+1),karar:"beklemede"})),gecmis:[{t:now,d:"alindi"}]};
@@ -663,7 +672,7 @@ async function loadAdmin(){let rows=[];
  const tabs=`<div class="tabs" style="margin-bottom:14px"><button class="${ADMTAB==="b"?"on":""}" data-tab="b">📋 Başvurular</button><button class="${ADMTAB==="k"?"on":""}" data-tab="k">🎲 Kura</button>${AUTH?'<button data-out style="margin-left:auto">Çıkış</button>':""}</div>`;
  if(ADMTAB==="k"){$("#admBody").innerHTML=tabs+kuraAdminHTML(rows);bindAdmin(rows);return}
  const tot={};rows.forEach(r=>(r.takimlar||[]).forEach(t=>{tot[t.kat]=(tot[t.kat]||0)+1}));
- $("#admBody").innerHTML=tabs+`<div style="display:flex;gap:8px;flex-wrap:wrap;margin-bottom:12px"><button class="btn btn-p" id="xlsx">📥 Excel'e aktar (${rows.length} başvuru)</button><button class="btn btn-g" id="recount">🔄 Kontenjan sayaçlarını başvurulardan yeniden hesapla</button></div><div class="counter">${CATS.map(c=>`<span>${c.em} ${c.name}: <b>${tot[c.id]||0}</b>/${c.q[0]}</span>`).join("")}</div><div style="overflow:auto"><table><tr><th>Kod / Okul</th><th>Takımlar ve karar</th><th>Durum</th><th>Not</th><th></th></tr>${rows.map(r=>`<tr data-id="${esc(r.id)}"><td><b>${esc(r.kod)}</b><br>${esc(r.okul)}<br><small style="color:var(--mut)">${esc(r.ilce)}/${esc(r.il)} · ${esc(r.danisman)} · ${esc(r.danTel)}</small></td>
+ $("#admBody").innerHTML=tabs+`<div style="display:flex;gap:8px;flex-wrap:wrap;margin-bottom:12px"><button class="btn btn-p" id="xlsx">📥 Excel'e aktar (${rows.length} başvuru)</button><button class="btn btn-g" id="recount">🔄 Kontenjan sayaçlarını başvurulardan yeniden hesapla</button></div><div class="counter">${CATS.map(c=>`<span>${c.em} ${c.name}: <b>${tot[c.id]||0}</b>/${c.q[0]}</span>`).join("")}</div><div style="overflow:auto"><table><tr><th>Kod / Okul</th><th>Takımlar ve karar</th><th>Durum</th><th>Not</th><th></th></tr>${rows.map(r=>`<tr data-id="${esc(r.id)}"><td><b>${esc(r.kod)}</b><br>${esc(r.okul)}<br>${(r.takimlar||[]).some(t=>(CATS.find(c=>c.id===t.kat)||{}).local)&&!isInegol(r.il,r.ilce)?'<small style="color:var(--rd);font-weight:700">⚠️ İnegöl dışı okul · Serbest kategori başvurusu</small><br>':""}<small style="color:var(--mut)">${esc(r.ilce)}/${esc(r.il)} · ${esc(r.danisman)} · ${esc(r.danTel)}</small></td>
  <td>${(r.takimlar||[]).map((t,i)=>{const c=CATS.find(x=>x.id===t.kat)||{name:t.kat};return `<div style="margin-bottom:6px">${esc(c.name)} <small>(${t.tur})</small><br>${t.yedekSira?`<small style="color:var(--go)"> · yedek ${t.yedekSira}. sıra</small>`:""}${t.kuraAsil?'<small style="color:var(--gr)"> · kura ile asil</small>':""}${t.yedektenAsil?'<small style="color:var(--gr)"> · yedekten çağrıldı</small>':""}<select data-t="${i}">${Object.entries(KR).map(([k,v])=>`<option value="${k}" ${t.karar===k?"selected":""}>${v[0]}</option>`).join("")}</select></div>`}).join("")}</td>
  <td><select data-s>${ST.map(s=>`<option value="${s[0]}" ${r.durum===s[0]?"selected":""}>${s[1]}</option>`).join("")}</select></td><td><input data-n value="${esc(r.onNot)}" placeholder="Takıma not"></td><td><button class="btn btn-p" style="padding:7px 14px;font-size:13px" data-save>Kaydet</button><br><button class="btn btn-g" style="padding:6px 12px;font-size:12px;margin-top:6px;color:var(--rd)" data-del>🗑 Sil</button></td></tr>`).join("")}</table></div>`;
  bindAdmin(rows)}
