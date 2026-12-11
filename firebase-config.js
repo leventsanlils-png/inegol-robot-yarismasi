@@ -1,6 +1,6 @@
 // İnegöl Ulusal Robot Yarışması 2027 - Firebase bağlantı ayarları
-// Tek eksik: apiKey. Firebase Console > Proje ayarları > Genel > "inegol-robot-web"
-// uygulamasının yapılandırmasındaki apiKey değerini aşağıya yapıştırın.
+// Not: Site, ayarları otomatik olarak https://inegol-robot-2027.web.app/__/firebase/init.js
+// adresinden alır. Bu dosya yalnızca yedek içindir; doldurulması gerekmez.
 window.FIREBASE_CONFIG = {
   apiKey: "BURAYA_API_KEY_YAPISTIRIN",
   authDomain: "inegol-robot-2027.firebaseapp.com",
