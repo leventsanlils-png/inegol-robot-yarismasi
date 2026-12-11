@@ -437,7 +437,7 @@ const CATS=[
 ];
 const LV={oo:["Ortaokul","t-oo"],li:["Lise","t-li"],ol:["Ortaokul – Lise","t-ol"]};
 const fits=(c,k)=>c.lv==="ol"||c.lv===k;
-const SAHA={temel:["saha/temel.jpg","Temel Çizgi İzleyen yarışma pisti"],toz:["saha/toz.jpg","Tozkoparan yarışma pisti"],futbol:["saha/futbol.jpg","Robot Futbolu sahası ve ölçüleri"],sumo:["saha/sumo.jpg","Sumo dohyo tasarımı"],labirent:["saha/labirent.jpg","Labirent yarışma sahası"],drone:["saha/drone.jpg","Drone Futbolu yarışma şartnamesi"]};
+const SAHA={temel:["saha/temel.jpg","Temel Çizgi İzleyen yarışma pisti"],hizli:["saha/hizli.jpg","Hızlı Çizgi İzleyen yarışma pisti"],toz:["saha/toz.jpg","Tozkoparan yarışma pisti"],futbol:["saha/futbol.jpg","Robot Futbolu sahası ve ölçüleri"],sumo:["saha/sumo.jpg","Sumo dohyo tasarımı"],labirent:["saha/labirent.jpg","Labirent yarışma sahası"],drone:["saha/drone.jpg","Drone Futbolu yarışma şartnamesi"]};
 function zoomImg(src,alt){const im=$("#imgModal img");im.src=src;im.alt=alt||"";$("#imgModal").classList.add("on")}
 function renderCats(f="all"){
   $("#cats").innerHTML=CATS.filter(c=>f==="all"||fits(c,f)).map(c=>`<button class="cat" style="--c:${c.c}" data-id="${c.id}">${SAHA[c.id]?`<img class="cimg" src="${SAHA[c.id][0].replace(".jpg","-k.jpg")}" alt="${SAHA[c.id][1]}" loading="lazy">`:""}
